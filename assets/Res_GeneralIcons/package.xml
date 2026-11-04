@@ -2,6 +2,8 @@
 <packageDescription id="37kbt1d9">
   <resources>
     <folder id="/AttriIcons/" name="AttriIcons" path="/" atlas="10"/>
+    <folder id="/HeadIcon/" name="HeadIcon" path="/" atlas="9"/>
+    <folder id="/NormalIcon/" name="NormalIcon" path="/" atlas="8"/>
     <image id="rrza1q" name="image_nfy_common_icon_jichushuxing_mingzhong.png" path="/AttriIcons/" exported="true"/>
     <image id="rrza1r" name="image_nfy_common_icon_jichushuxing_mingzhong2.png" path="/AttriIcons/" exported="true"/>
     <image id="rrza1s" name="image_nfy_common_icon_jichushuxing_renxing.png" path="/AttriIcons/" exported="true"/>
@@ -34,7 +36,6 @@
     <image id="rrza6h" name="image_nfy_common_ui_shuxingxinxi_tubiao_zhimingshanghai2.png" path="/AttriIcons/" exported="true"/>
     <image id="rrza6i" name="image_nfy_common_ui_shuxingxinxi_tubiao_zhimingyiji.png" path="/AttriIcons/" exported="true"/>
     <image id="rrza6j" name="image_nfy_common_ui_shuxingxinxi_tubiao_zhimingyiji2.png" path="/AttriIcons/" exported="true"/>
-    <folder id="/HeadIcon/" name="HeadIcon" path="/" atlas="9"/>
     <image id="ilnmbd" name="ui_boss_renxing_2.png" path="/HeadIcon/" exported="true"/>
     <image id="ilnmbe" name="ui_boss_shoumenyuan.png" path="/HeadIcon/" exported="true"/>
     <image id="ilnmbf" name="ui_boss_touxiang_1.png" path="/HeadIcon/" exported="true"/>
@@ -580,7 +581,6 @@
     <image id="ilnmqf" name="ui_boss_manhao_1.png" path="/HeadIcon/" exported="true"/>
     <image id="ilnmqg" name="ui_boss_nianshou.png" path="/HeadIcon/" exported="true"/>
     <image id="ilnmqh" name="ui_boss_renxing_1.png" path="/HeadIcon/" exported="true"/>
-    <folder id="/NormalIcon/" name="NormalIcon" path="/" atlas="8"/>
     <image id="rrza2v" name="image_nfy_common_ui_fuyong_pinzhi_n.png" path="/NormalIcon/" exported="true"/>
     <image id="rrza2w" name="image_nfy_common_ui_fuyong_pinzhi_r.png" path="/NormalIcon/" exported="true"/>
     <image id="rrza2x" name="image_nfy_common_ui_fuyong_pinzhi_r_j.png" path="/NormalIcon/" exported="true"/>
@@ -618,6 +618,20 @@
     <image id="hxlish" name="ui_tx_lishihe.png" path="/HeadIcon/" exported="true"/>
     <image id="hxlise" name="ui_tx_liseyu.png" path="/HeadIcon/" exported="true"/>
     <image id="hxyoul" name="ui_tx_youli.png" path="/HeadIcon/" exported="true"/>
+    <image id="b5d1be" name="ui_huoban_hud_di_tx1.png" path="/PartnerIcons/" exported="true"/>
+    <image id="943b88" name="ui_huoban_hud_di_tx2.png" path="/PartnerIcons/" exported="true"/>
+    <image id="2b5b7c" name="ui_huoban_hud_di_tx3.png" path="/PartnerIcons/" exported="true"/>
+    <image id="08f0b5" name="ui_huoban_hud_di_tx4.png" path="/PartnerIcons/" exported="true"/>
+    <image id="7d8363" name="ui_huoban_hud_di_tx5.png" path="/PartnerIcons/" exported="true"/>
+    <image id="58a646" name="ui_huoban_tx_1.png" path="/PartnerIcons/" exported="true"/>
+    <image id="615486" name="ui_huoban_tx_2.png" path="/PartnerIcons/" exported="true"/>
+    <image id="4986bf" name="ui_huoban_tx_2_hei.png" path="/PartnerIcons/" exported="true"/>
+    <image id="3ded46" name="ui_huoban_tx_3.png" path="/PartnerIcons/" exported="true"/>
+    <image id="daa953" name="ui_huoban_tx_3_hei.png" path="/PartnerIcons/" exported="true"/>
+    <image id="5c59e7" name="ui_huoban_tx_4.png" path="/PartnerIcons/" exported="true"/>
+    <image id="3ac00d" name="ui_huoban_tx_4_hei.png" path="/PartnerIcons/" exported="true"/>
+    <image id="f9a1b8" name="ui_huoban_tx_5.png" path="/PartnerIcons/" exported="true"/>
+    <image id="7ea511" name="ui_huoban_tx_5_hei.png" path="/PartnerIcons/" exported="true"/>
   </resources>
   <publish name=""/>
 </packageDescription>

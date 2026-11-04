@@ -11,13 +11,13 @@
       <Button icon="ui://37kbt1d9ilnml8"/>
     </component>
     <component id="n8_mwfi" name="n4" src="mwfi4o" fileName="CreatePlayer/RoleTypeSelectorBtn.xml" xy="170,0" size="160,100">
-      <Button icon="ui://prtk9m3q58a646"/>
+      <Button icon="ui://37kbt1d958a646"/>
     </component>
     <component id="n9_mwfi" name="n5" src="mwfi4o" fileName="CreatePlayer/RoleTypeSelectorBtn.xml" xy="170,110" size="160,100">
-      <Button icon="ui://prtk9m3q5c59e7"/>
+      <Button icon="ui://37kbt1d95c59e7"/>
     </component>
     <component id="n10_mwfi" name="n6" src="mwfi4o" fileName="CreatePlayer/RoleTypeSelectorBtn.xml" xy="170,220" size="160,100">
-      <Button icon="ui://prtk9m3qf9a1b8"/>
+      <Button icon="ui://37kbt1d9f9a1b8"/>
     </component>
   </displayList>
 </component>
