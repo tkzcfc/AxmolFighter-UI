@@ -291,6 +291,9 @@
     <component id="pi8u1" name="LoadingProgressBar.xml" path="/Widgets/" exported="true"/>
     <image id="sz4e5" name="ui_load_zi_0.png" path="/Images/" exported="true"/>
     <component id="jtkpc" name="LoadingLayer.xml" path="/" exported="true"/>
+    <image id="e5jbg" name="ui_xin_hud_yaogan_bg_01.png" path="/Images/" exported="true"/>
+    <image id="e6jth" name="ui_jineng_heidiban.png" path="/Images/" exported="true"/>
+    <component id="j4stk" name="Joystick.xml" path="/Widgets/" exported="true"/>
   </resources>
   <publish name=""/>
 </packageDescription>

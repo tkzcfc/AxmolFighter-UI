@@ -13,7 +13,7 @@
     <component id="n3" name="skillPad" src="s9pad" xy="804,384" size="460,320" fileName="SkillPad.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
     </component>
-    <component id="n4" name="joystick" src="j4stk" xy="16,444" size="260,260" fileName="Joystick.xml">
+    <component id="n4" name="joystick" src="j4stk" fileName="Widgets/Joystick.xml" pkg="xsbz3guo" xy="16,444" size="260,260">
       <relation target="" sidePair="left-left,bottom-bottom"/>
     </component>
   </displayList>

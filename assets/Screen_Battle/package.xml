@@ -7,7 +7,6 @@
     <component id="p5sts" name="PlayerStatus.xml" path="/" exported="false"/>
     <component id="u2pse" name="PauseButton.xml" path="/" exported="false"/>
     <component id="s9pad" name="SkillPad.xml" path="/" exported="false"/>
-    <component id="j4stk" name="Joystick.xml" path="/" exported="false"/>
     <component id="t6bar" name="TargetBar.xml" path="/" exported="false"/>
     <component id="b7bos" name="BossBar.xml" path="/" exported="false"/>
     <component id="f1buf" name="BuffItem.xml" path="/" exported="true"/>
@@ -35,8 +34,6 @@
     <image id="e2abg" name="ui_xin_hud_jineng_bg.png" path="/Images/" exported="true"/>
     <image id="e3dge" name="ui_hud_jineng_shanbi.png" path="/Images/" exported="true"/>
     <image id="e4dgc" name="ui_hud_jineng_shanbi_cd.png" path="/Images/" exported="true"/>
-    <image id="e5jbg" name="ui_xin_hud_yaogan_bg_01.png" path="/Images/" exported="true"/>
-    <image id="e6jth" name="ui_jineng_heidiban.png" path="/Images/" exported="true"/>
     <image id="e7dgh" name="ui_hud_jineng_shanbi_hei.png" path="/Images/" exported="true"/>
   </resources>
   <publish name=""/>
