@@ -6,7 +6,7 @@
     <image id="n1_mwfi" name="n1" src="mwfi3t" fileName="Img_CeatePlayer/image_nfy_createplayer_ui_juesechuangjian_zhujiemian_juese_kuang_liang.png" xy="0,0">
       <gearDisplay controller="button" pages="3,5"/>
     </image>
-    <loader id="n3_mwfi" name="icon" xy="0,0" size="150,150" url="ui://yepb0cf9mwfi37" autoSize="true"/>
+    <loader id="n3_mwfi" name="icon" xy="0,0" size="150,150" url="ui://yepb0cf9mwfi37" align="center" vAlign="middle"/>
     <image id="n2_mwfi" name="imgIsCreate" src="mwfi3s" fileName="Img_CeatePlayer/image_nfy_createplayer_ui_juesechuangjian_zhujiemian_juese_kuang_fengtiao.png" xy="8,63" visible="false"/>
   </displayList>
   <Button mode="Radio"/>
