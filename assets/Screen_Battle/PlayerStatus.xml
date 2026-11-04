@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="420,120" opaque="false">
+<component size="420,136" opaque="false">
   <displayList>
     <image id="n0" name="frame" src="a4frm" xy="12,16" size="96,88" touchable="false"/>
     <loader id="n1" name="portrait" xy="26,24" size="68,72" url="ui://mipzrni9a5por" align="center" vAlign="middle" fill="scale" touchable="false"/>
@@ -10,6 +10,9 @@
     </component>
     <component id="n5" name="mpBar" src="m3mpb" xy="120,86" size="284,18" fileName="MpBar.xml">
       <ProgressBar value="40" max="50"/>
+    </component>
+    <component id="n6" name="rageBar" src="r4rgb" xy="120,110" size="284,18" fileName="RageBar.xml">
+      <ProgressBar value="0" max="100"/>
     </component>
   </displayList>
 </component>

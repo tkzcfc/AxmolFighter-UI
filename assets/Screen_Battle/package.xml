@@ -14,6 +14,7 @@
     <component id="q0skl" name="SkillButton.xml" path="/" exported="true"/>
     <component id="h2hpb" name="HpBar.xml" path="/" exported="false"/>
     <component id="m3mpb" name="MpBar.xml" path="/" exported="false"/>
+    <component id="r4rgb" name="RageBar.xml" path="/" exported="false"/>
     <component id="t1hpb" name="TargetHpBar.xml" path="/" exported="false"/>
     <image id="a1thb" name="ui_hud_yaogan.png" path="/Images/" exported="true"/>
     <image id="a2pau" name="ui_xin_yingdi_bn_zanting.png" path="/Images/" exported="true"/>
