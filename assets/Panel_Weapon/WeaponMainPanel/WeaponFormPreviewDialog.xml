@@ -2,8 +2,8 @@
 <component size="560,640">
   <displayList>
     <graph id="n0_wpn" name="bg" xy="0,0" size="560,640" type="rect" lineSize="0" fillColor="#e0141820"/>
-    <text id="n1_wpn" name="titleText" xy="20,12" size="400,32" fontSize="22" color="#ffffff" text="形态预览"/>
-    <loader3D id="n2_wpn" name="loaderAvatar" xy="40,48" size="480,520" align="center" vAlign="bottom" animation="" skin="" loop="true"/>
+    <text id="n1_wpn" name="titleText" xy="20,12" size="92,32" fontSize="22" color="#ffffff" text="形态预览"/>
+    <loader3D id="n2_wpn" name="loaderAvatar" xy="40,176" size="480,256" align="center" vAlign="bottom" animation="" skin="" loop="true"/>
     <component id="n3_wpn" name="btnClose" src="rrzaah" fileName="Widgets/ButtonYes.xml" pkg="xsbz3guo" xy="190,570">
       <Button title="关闭"/>
     </component>
