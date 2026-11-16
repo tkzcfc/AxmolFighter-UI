@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1280,720">
+  <controller name="result" pages="0,win,1,lose" selected="0"/>
+  <displayList>
+    <graph id="n0_brsl" name="mask" xy="0,0" size="1280,720" type="rect" lineSize="0" fillColor="#b3000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <image id="n1_brsl" name="cardBg" src="edc1o" fileName="Images/img_frame_bg.png" pkg="xsbz3guo" xy="320,120" size="640,480" group="n2_brsl"/>
+    <text id="n3_brsl" name="txtTitle" xy="320,148" size="640,64" group="n2_brsl" font="ui://xsbz3guorrza1n" fontSize="42" color="#f2d38a" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" strokeSize="2" text="胜利">
+      <gearColor controller="result" pages="0,1" values="#f2d38a,#000000|#ff8f8f,#000000"/>
+      <gearText controller="result" pages="0,1" values="胜利|失败"/>
+    </text>
+    <text id="n4_brsl" name="txtCopy" xy="360,230" size="560,40" group="n2_brsl" font="ui://xsbz3guorrza1o" fontSize="24" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="副本 101"/>
+    <text id="n5_brsl" name="n5" xy="400,290" size="160,36" group="n2_brsl" font="ui://xsbz3guorrza1o" fontSize="22" color="#c8c8c8" vAlign="middle" autoSize="none" text="用时"/>
+    <text id="n6_brsl" name="txtTime" xy="560,290" size="320,36" group="n2_brsl" font="ui://xsbz3guorrza1o" fontSize="22" color="#ffffff" vAlign="middle" autoSize="none" text="00:00"/>
+    <text id="n7_brsl" name="n7" xy="400,340" size="160,36" group="n2_brsl" font="ui://xsbz3guorrza1o" fontSize="22" color="#c8c8c8" vAlign="middle" autoSize="none" text="最高连击"/>
+    <text id="n8_brsl" name="txtCombo" xy="560,340" size="320,36" group="n2_brsl" font="ui://xsbz3guorrza1o" fontSize="22" color="#ffffff" vAlign="middle" autoSize="none" text="0"/>
+    <text id="n9_brsl" name="n9" xy="400,390" size="160,36" group="n2_brsl" font="ui://xsbz3guorrza1o" fontSize="22" color="#c8c8c8" vAlign="middle" autoSize="none" text="评价"/>
+    <text id="n10_brsl" name="txtEvaluate" xy="560,390" size="320,36" group="n2_brsl" font="ui://xsbz3guorrza1o" fontSize="22" color="#ffffff" vAlign="middle" autoSize="none" text="0"/>
+    <component id="n11_brsl" name="btnRetry" src="edc1y" fileName="Widgets/ButtonGeneral.xml" pkg="xsbz3guo" xy="400,500" size="220,56" group="n2_brsl">
+      <gearDisplay controller="result" pages="1"/>
+      <Button title="再来一次" titleFontSize="22"/>
+    </component>
+    <component id="n12_brsl" name="btnReturn" src="edc1y" fileName="Widgets/ButtonGeneral.xml" pkg="xsbz3guo" xy="530,500" size="220,56" group="n2_brsl">
+      <gearXY controller="result" pages="0,1" values="530,500|660,500"/>
+      <Button title="返回城镇" titleFontSize="22"/>
+    </component>
+    <group id="n2_brsl" name="card" xy="320,120" size="640,480" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+  </displayList>
+  <transition name="fadeIn" frameRate="30">
+    <item time="0" type="Alpha" target="n2_brsl" tween="true" startValue="0" endValue="1" duration="10" ease="Sine.Out"/>
+  </transition>
+</component>

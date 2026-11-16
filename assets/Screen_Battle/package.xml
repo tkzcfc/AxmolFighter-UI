@@ -3,6 +3,7 @@
   <resources>
     <component id="pi8u2" name="GameScreen.xml" path="/" exported="true"/>
     <component id="k3hpa" name="BattleHudPanel.xml" path="/" exported="true"/>
+    <component id="brsl0" name="BattleResultPanel.xml" path="/" exported="true"/>
     <component id="m8ctr" name="BattleHudPanelContainer.xml" path="/" exported="true"/>
     <component id="p5sts" name="PlayerStatus.xml" path="/" exported="false"/>
     <component id="u2pse" name="PauseButton.xml" path="/" exported="false"/>

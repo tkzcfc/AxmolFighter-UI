@@ -3,15 +3,10 @@
   <resources>
     <image id="edc14" name="ui_toast_bg.png" path="/Images/" exported="true"/>
     <component id="edc17" name="Component1.xml" path="/"/>
-    <font id="edc18" name="Faint-DNF-Song-12px-Medium.ttf" path="/Fonts/" exported="true" renderMode="" samplePointSize="16"/>
     <image id="edc1m" name="img_black.png" path="/Images/" exported="true" scale="9grid" scale9grid="57,14,114,28"/>
     <image id="edc1n" name="img_frame_bar_bg.png" path="/Images/" exported="true" scale="9grid" scale9grid="43,6,86,12"/>
     <image id="edc1o" name="img_frame_bg.png" path="/Images/" exported="true" scale="9grid" scale9grid="11,8,22,16"/>
-    <image id="edc1p" name="img_btn_general_pressed.png" path="/Widgets/ButtonGeneral/" scale="9grid" scale9grid="14,6,28,12"/>
-    <image id="edc1q" name="img_btn_general_disabled.png" path="/Widgets/ButtonGeneral/" scale="9grid" scale9grid="14,6,28,12"/>
-    <image id="edc1w" name="img_btn_general_normal.png" path="/Widgets/ButtonGeneral/" scale="9grid" scale9grid="14,6,28,12"/>
-    <image id="edc1x" name="img_btn_general_hover.png" path="/Widgets/ButtonGeneral/" scale="9grid" scale9grid="14,6,28,12"/>
-    <component id="edc1y" name="ButtonGeneral.xml" path="/Widgets/ButtonGeneral/" exported="true"/>
+    <component id="edc1y" name="ButtonGeneral.xml" path="/Widgets/" exported="true"/>
     <component id="edc11b" name="MessageDialog.xml" path="/Widgets/" exported="true"/>
     <component id="edc11c" name="ButtonClose.xml" path="/Widgets/" exported="true"/>
     <sound id="su8j1g" name="click_1.ogg" path="/Audio/"/>
@@ -270,8 +265,8 @@
     <sound id="rrzaaf" name="ui_close_4.mp3" path="/Audio/" exported="true"/>
     <component id="rrzaag" name="ButtonHelpTitle.xml" path="/Widgets/" exported="true"/>
     <component id="rrzaah" name="ButtonYes.xml" path="/Widgets/" exported="true"/>
-    <component id="rrzaai" name="WindowTitleBar.xml" path="/Widgets/Win1/"/>
-    <component id="rrzaaj" name="WinFrame1.xml" path="/Widgets/Win1/"/>
+    <component id="rrzaai" name="WindowTitleBar.xml" path="/Widgets/FrameNormal/"/>
+    <component id="rrzaaj" name="WinFrameNormal.xml" path="/Widgets/FrameNormal/" exported="true"/>
     <component id="rrzaak" name="ButtonNo.xml" path="/Widgets/" exported="true"/>
     <image id="mwfiap" name="image_nfy_role_ui_jiaoshejiemian_mingzidiban.png" path="/Images/Misc/" scale="9grid" scale9grid="10,12,20,24"/>
     <image id="mwfiau" name="image_nfy_role_ui_jiaoshejiemian_zhezhaodiban.png" path="/Images/Misc/" scale="9grid" scale9grid="10,12,20,24"/>

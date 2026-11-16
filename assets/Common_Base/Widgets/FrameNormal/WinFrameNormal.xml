@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="471,300">
+  <controller name="c1" alias="是否显示关闭按钮" exported="true" pages="0,,1," selected="0">
+    <remark page="0" value="显示关闭按钮"/>
+    <remark page="1" value="隐藏关闭按钮"/>
+    <action type="change_page" fromPage="0,1" toPage="0,1" objectId="n1_rrza" controller="c1" targetPage="~1"/>
+  </controller>
+  <controller name="c2" alias="是否显示帮助按钮" exported="true" pages="0,,1," selected="0">
+    <remark page="0" value="显示帮助按钮"/>
+    <remark page="1" value="隐藏帮助按钮"/>
+    <action type="change_page" fromPage="" toPage="" objectId="n1_rrza" controller="c2" targetPage="~1"/>
+  </controller>
+  <displayList>
+    <image id="n0_rrza" name="n0" src="rrza3x" fileName="Images/Misc/image_nfy_common_ui_new_tongyong_erji_diban.png" xy="0,65" size="471,235">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <component id="n1_rrza" name="title" src="rrzaai" fileName="Widgets/Win1/WindowTitleBar.xml" xy="0,0" size="471,68">
+      <relation target="" sidePair="width-width,top-top"/>
+      <Label title="我是标题文本"/>
+    </component>
+  </displayList>
+  <customProperty target="title" propertyId="0" label="窗口标题"/>
+</component>
