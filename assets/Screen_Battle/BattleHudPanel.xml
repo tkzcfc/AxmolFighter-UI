@@ -10,7 +10,7 @@
     <component id="n2" name="pauseButton" src="u2pse" xy="425,0" size="430,54" fileName="PauseButton.xml">
       <relation target="" sidePair="center-center,top-top"/>
     </component>
-    <component id="n3" name="skillPad" src="s9pad" xy="804,304" size="460,400" fileName="SkillPad.xml">
+    <component id="n3" name="skillPad" src="s9pad" xy="816,224" size="448,480" fileName="SkillPad.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
     </component>
     <component id="n4" name="joystick" src="j4stk" fileName="Widgets/Joystick.xml" pkg="xsbz3guo" xy="16,444" size="260,260">
