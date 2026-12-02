@@ -2,6 +2,12 @@
 <component size="90,90" extention="Button">
   <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
   <displayList>
+    <image id="n6_pl" name="plateBack" src="e2abg" xy="0,0" size="90,90" alpha="0.7" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n5_pl" name="plate" src="e2abg" xy="0,0" size="90,90" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
     <image id="n0_bg" name="bg" src="e0kuz" xy="0,0" size="90,90" touchable="false">
       <gearColor controller="button" pages="3" values="#ffcc4d" default="#ffffff"/>
       <relation target="" sidePair="width-width,height-height"/>
@@ -15,7 +21,7 @@
     <text id="n3_tx" name="cd" xy="0,30" size="90,30" fontSize="26" color="#ffffff" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" strokeSize="2" text="" touchable="false">
       <relation target="" sidePair="width-width,middle-middle"/>
     </text>
-    <text id="n4_tl" name="title" xy="4,30" size="82,30" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" strokeSize="2" text="" touchable="false">
+    <text id="n4_tl" name="title" xy="4,30" size="82,30" fontSize="22" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" strokeColor="#000000" strokeSize="2" text="" touchable="false">
       <relation target="" sidePair="width-width,middle-middle"/>
     </text>
   </displayList>
