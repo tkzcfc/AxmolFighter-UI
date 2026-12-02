@@ -1,44 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="448,480" opaque="false">
   <displayList>
-    <component id="n0" name="skill0" src="q0skl" xy="110,380" size="88,88" fileName="SkillButton.xml">
+    <component id="n0" name="skill0" src="q0skl" xy="54,196" size="88,88" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
     </component>
-    <component id="n1" name="skill1" src="q0skl" xy="114,282" size="88,88" fileName="SkillButton.xml">
+    <component id="n1" name="skill1" src="q0skl" xy="152,196" size="88,88" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
     </component>
-    <component id="n2" name="skill2" src="q0skl" xy="134,180" size="88,88" fileName="SkillButton.xml">
+    <component id="n2" name="skill2" src="q0skl" xy="250,196" size="88,88" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
     </component>
-    <component id="n3" name="skill3" src="q0skl" xy="230,136" size="88,88" fileName="SkillButton.xml">
+    <component id="n3" name="skill3" src="q0skl" xy="348,196" size="88,88" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
     </component>
-    <component id="n4" name="skill4" src="q0skl" xy="326,142" size="88,88" fileName="SkillButton.xml">
+    <component id="n4" name="skill4" src="q0skl" xy="54,98" size="88,88" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
     </component>
-    <component id="n5" name="skill5" src="q0skl" xy="344,240" size="88,88" fileName="SkillButton.xml">
+    <component id="n5" name="skill5" src="q0skl" xy="152,98" size="88,88" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
     </component>
-    <component id="n6" name="jump" src="q0skl" xy="208,376" size="88,88" fileName="SkillButton.xml">
+    <component id="n12" name="skill6" src="q0skl" xy="250,98" size="88,88" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
     </component>
-    <component id="n7" name="dodge" src="q0skl" xy="212,276" size="88,88" fileName="SkillButton.xml">
+    <component id="n13" name="skill7" src="q0skl" xy="348,98" size="88,88" fileName="SkillButton.xml">
+      <relation target="" sidePair="right-right,bottom-bottom"/>
+    </component>
+    <component id="n14" name="skill8" src="q0skl" xy="54,0" size="88,88" fileName="SkillButton.xml">
+      <relation target="" sidePair="right-right,bottom-bottom"/>
+    </component>
+    <component id="n15" name="skill9" src="q0skl" xy="152,0" size="88,88" fileName="SkillButton.xml">
+      <relation target="" sidePair="right-right,bottom-bottom"/>
+    </component>
+    <component id="n16" name="skill10" src="q0skl" xy="250,0" size="88,88" fileName="SkillButton.xml">
+      <relation target="" sidePair="right-right,bottom-bottom"/>
+    </component>
+    <component id="n17" name="skill11" src="q0skl" xy="348,0" size="88,88" fileName="SkillButton.xml">
+      <relation target="" sidePair="right-right,bottom-bottom"/>
+    </component>
+    <component id="n6" name="jump" src="q0skl" xy="208,392" size="88,88" fileName="SkillButton.xml">
+      <relation target="" sidePair="right-right,bottom-bottom"/>
+    </component>
+    <component id="n7" name="dodge" src="q0skl" xy="208,294" size="88,88" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
       <Button icon="ui://mipzrni9e3dge"/>
     </component>
-    <component id="n8" name="attack" src="q0skl" xy="308,340" size="128,128" fileName="SkillButton.xml">
+    <component id="n8" name="attack" src="q0skl" xy="308,352" size="128,128" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
       <Button icon="ui://mipzrni9b4atk"/>
     </component>
-    <component id="n9" name="pageFlip" src="q0skl" xy="12,352" size="88,88" fileName="SkillButton.xml">
+    <component id="n9" name="pageFlip" src="q0skl" xy="12,294" size="88,88" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
-      <Button title="1/2"/>
+      <Button title="1/1"/>
     </component>
-    <component id="n10" name="crazy" src="q0skl" xy="230,36" size="88,88" fileName="SkillButton.xml">
+    <component id="n10" name="crazy" src="q0skl" xy="110,294" size="88,88" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
       <Button title="爆气"/>
     </component>
-    <component id="n11" name="awaken" src="q0skl" xy="328,42" size="88,88" fileName="SkillButton.xml" visible="false">
+    <component id="n11" name="awaken" src="q0skl" xy="110,392" size="88,88" fileName="SkillButton.xml" visible="false">
       <relation target="" sidePair="right-right,bottom-bottom"/>
       <Button title="觉醒"/>
     </component>
