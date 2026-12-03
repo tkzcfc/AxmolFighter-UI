@@ -7,7 +7,7 @@
     <component id="m8ctr" name="BattleHudPanelContainer.xml" path="/" exported="true"/>
     <component id="p5sts" name="PlayerStatus.xml" path="/" exported="false"/>
     <component id="u2pse" name="PauseButton.xml" path="/" exported="false"/>
-    <component id="s9pad" name="SkillPad.xml" path="/" exported="false"/>
+    <component id="s9pad" name="SkillPad.xml" path="/" exported="true"/>
     <component id="t6bar" name="TargetBar.xml" path="/" exported="false"/>
     <component id="b7bos" name="BossBar.xml" path="/" exported="false"/>
     <component id="f1buf" name="BuffItem.xml" path="/" exported="true"/>

@@ -1,22 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="128,148" extention="Button">
-  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+<component size="580,148" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver,4,disabled,5,selectedDisabled" selected="0"/>
   <displayList>
-    <graph id="n0_skl" name="n0" xy="0,0" size="128,148" type="rect" lineSize="1" lineColor="#ff555555" fillColor="#ff1e2230">
-      <relation target="" sidePair="width-width,height-height"/>
-      <gearDisplay controller="button" pages="1,3"/>
-    </graph>
-    <graph id="n1_skl" name="n1" xy="0,0" size="128,148" type="rect" lineSize="1" lineColor="#ff888888" fillColor="#ff2a2e38">
-      <relation target="" sidePair="width-width,height-height"/>
-      <gearDisplay controller="button" pages="0,2"/>
-    </graph>
-    <loader id="n2_skl" name="icon" xy="14,8" size="100,100" align="center" vAlign="middle" fill="scale" clearOnPublish="true"/>
-    <graph id="n3_skl" name="loaderSelectGlow" xy="0,0" size="128,148" type="rect" lineSize="3" lineColor="#ffffcc66" fillColor="#00ffffff" visible="false">
+    <graph id="n0_skl" name="back" xy="0,0" size="580,148" type="rect" lineSize="1" lineColor="#454750" fillColor="#ee222633" touchable="false">
       <relation target="" sidePair="width-width,height-height"/>
     </graph>
-    <text id="n4_skl" name="title" xy="4,112" size="120,32" fontSize="14" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="">
-      <relation target="" sidePair="width-width"/>
-    </text>
+    <graph id="n1_skl" name="hoverBack" xy="0,0" size="580,148" type="rect" lineSize="1" lineColor="#a68a56" fillColor="#ff303340" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+      <gearDisplay controller="button" pages="1,2,3"/>
+    </graph>
+    <loader id="n9_skl" name="iconFrame" xy="14,14" size="88,88" url="ui://mipzrni9e2abg" align="center" vAlign="middle" fill="scale" touchable="false"/>
+    <loader id="n2_skl" name="icon" xy="22,22" size="72,72" align="center" vAlign="middle" fill="scale" clearOnPublish="true" tooltips="拖动技能图标到右侧槽位"/>
+    <graph id="n3_skl" name="loaderSelectGlow" xy="0,0" size="580,148" type="rect" lineSize="2" lineColor="#e7c981" fillColor="#00ffffff" visible="false" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n4_skl" name="title" xy="118,14" size="300,30" fontSize="22" color="#ffffff" autoSize="shrink" singleLine="true" text="技能名称" touchable="false"/>
+    <text id="n5_skl" name="levelText" xy="118,48" size="300,24" fontSize="16" color="#e9cf92" autoSize="none" text="等级" touchable="false"/>
+    <text id="n6_skl" name="descriptionText" xy="118,80" size="300,52" fontSize="15" leading="5" color="#b7bac4" autoSize="none" text="技能说明" touchable="false"/>
+    <text id="n7_skl" name="equippedText" xy="10,110" size="96,26" fontSize="14" color="#e9cf92" align="center" autoSize="shrink" singleLine="true" text="未装备" touchable="false"/>
+    <component id="n8_skl" name="btnUpgrade" src="rrzaah" fileName="Widgets/ButtonYes.xml" pkg="xsbz3guo" xy="438,18" size="126,44">
+      <Button title="升级" titleFontSize="19"/>
+    </component>
+    <text id="n10_skl" name="statusText" xy="434,76" size="134,56" fontSize="14" leading="5" color="#b7bac4" align="center" autoSize="none" text="" touchable="false"/>
   </displayList>
   <Button mode="Radio"/>
 </component>

@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1280,720">
   <displayList>
-    <text id="n0_skl" name="titleText" xy="80,24" size="520,36" fontSize="28" color="#ffffff" autoSize="none" text="技能"/>
-    <list id="n1_skl" name="itemList" xy="40,80" size="560,560" layout="flow_hz" overflow="scroll" lineGap="8" colGap="8" lineItemCount="4" defaultItem="ui://skl7n4p2skl2" autoClearItems="true">
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-    </list>
-    <text id="n2_skl" name="detailText" xy="640,40" size="580,400" fontSize="16" color="#dddddd" autoSize="none" text="Select a skill"/>
-    <component id="n3_skl" name="btnConfigSlots" src="rrzaah" fileName="Widgets/ButtonYes.xml" pkg="xsbz3guo" xy="640,520">
-      <Button title="技能槽配置"/>
+    <text id="n0_skl" name="titleText" xy="200,24" size="520,38" fontSize="28" color="#ffffff" autoSize="none" text="技能"/>
+    <text id="n4_skl" name="subtitleText" xy="40,78" size="580,26" fontSize="16" color="#b7bac4" autoSize="none" text="当前职业技能 · 点击每项右侧按钮升级"/>
+    <list id="n1_skl" name="itemList" xy="40,116" size="580,526" layout="column" overflow="scroll" scroll="vertical" scrollBar="auto" lineGap="10" selectionMode="none" defaultItem="ui://skl7n4p2skl2" autoClearItems="true"/>
+    <graph id="n5_skl" name="detailBack" xy="652,116" size="588,454" type="rect" lineSize="1" lineColor="#454750" fillColor="#d91a1e29" touchable="false"/>
+    <text id="n6_skl" name="detailHeading" xy="680,140" size="530,32" fontSize="22" color="#e9cf92" autoSize="none" text="技能详情"/>
+    <text id="n2_skl" name="detailText" xy="680,188" size="530,354" fontSize="18" leading="8" color="#dddddd" autoSize="none" text="点击左侧技能查看说明与升级条件。"/>
+    <text id="n7_skl" name="configHint" xy="652,594" size="588,28" fontSize="16" color="#b7bac4" autoSize="none" text="在技能配置中拖动技能，安排实战按键位置。"/>
+    <component id="n3_skl" name="btnConfigSlots" src="rrzaah" fileName="Widgets/ButtonYes.xml" pkg="xsbz3guo" xy="652,642" size="220,50">
+      <Button title="技能配置"/>
     </component>
+    <text id="n8_skl" name="feedbackText" xy="40,656" size="580,34" fontSize="16" color="#e9cf92" autoSize="none" text=""/>
   </displayList>
 </component>

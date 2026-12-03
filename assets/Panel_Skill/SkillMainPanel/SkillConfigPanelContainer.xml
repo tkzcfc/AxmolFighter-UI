@@ -1,27 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1280,720">
   <displayList>
-    <text id="n0_skl" name="titleText" xy="80,24" size="700,36" fontSize="28" color="#ffffff" autoSize="none" text="技能槽配置"/>
-    <text id="n1_skl" name="hintText" xy="80,64" size="1100,28" fontSize="16" color="#aaaaaa" autoSize="none" text="先点技能槽，再点下方技能进行装配；点清空可移除。"/>
-    <list id="n2_skl" name="slotList" xy="40,110" size="1200,140" layout="flow_hz" overflow="scroll" lineGap="8" colGap="8" lineItemCount="12" defaultItem="ui://skl7n4p2skl5" autoClearItems="true">
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-    </list>
-    <list id="n3_skl" name="skillList" xy="40,280" size="1200,360" layout="flow_hz" overflow="scroll" lineGap="8" colGap="8" lineItemCount="8" defaultItem="ui://skl7n4p2skl2" autoClearItems="true">
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-    </list>
-    <component id="n4_skl" name="btnClearSlot" src="rrzaah" fileName="Widgets/ButtonYes.xml" pkg="xsbz3guo" xy="40,660">
-      <Button title="清空槽位"/>
+    <text id="n0_skl" name="titleText" xy="200,24" size="700,38" fontSize="28" color="#ffffff" autoSize="none" text="技能配置"/>
+    <text id="n1_skl" name="hintText" xy="40,74" size="1200,28" fontSize="17" color="#e9cf92" autoSize="none" text="将左侧技能图标拖到右侧技能槽，即可装备。"/>
+    <text id="n6_skl" name="listHeading" xy="40,116" size="580,28" fontSize="20" color="#ffffff" autoSize="none" text="当前职业全部技能"/>
+    <list id="n3_skl" name="skillList" xy="40,158" size="580,482" layout="column" overflow="scroll" scroll="vertical" scrollBar="auto" lineGap="10" selectionMode="none" defaultItem="ui://skl7n4p2skl2" autoClearItems="true"/>
+    <graph id="n7_skl" name="divider" xy="650,116" size="1,524" type="rect" lineSize="0" fillColor="#55545b" touchable="false"/>
+    <text id="n8_skl" name="layoutHeading" xy="684,116" size="556,28" fontSize="20" color="#ffffff" autoSize="none" text="实战布局 · 第 1 页"/>
+    <component id="n2_skl" name="skillPad" src="s9pad" pkg="mipzrni9" fileName="SkillPad.xml" xy="744,156"/>
+    <text id="n9_skl" name="layoutHint" xy="684,604" size="234,40" fontSize="14" leading="4" color="#969da9" autoSize="none" text="下方固定动作仅供参照&#xA;不可拖入技能" touchable="false"/>
+    <text id="n10_skl" name="selectionText" xy="40,652" size="580,42" fontSize="16" leading="4" color="#b7bac4" autoSize="none" text="拖动图标装备；点击技能或槽位可查看状态。"/>
+    <component id="n4_skl" name="btnClearSlot" src="rrzaah" fileName="Widgets/ButtonYes.xml" pkg="xsbz3guo" xy="684,658" size="180,48">
+      <Button title="清空选中槽"/>
     </component>
-    <component id="n5_skl" name="btnReset" src="rrzaah" fileName="Widgets/ButtonYes.xml" pkg="xsbz3guo" xy="220,660">
-      <Button title="重置默认"/>
+    <component id="n5_skl" name="btnReset" src="rrzaah" fileName="Widgets/ButtonYes.xml" pkg="xsbz3guo" xy="1032,658" size="180,48">
+      <Button title="恢复默认"/>
     </component>
   </displayList>
 </component>
