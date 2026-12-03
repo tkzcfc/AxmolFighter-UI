@@ -17,5 +17,8 @@
     <loader id="n9_jtkp" name="n9" xy="70,422" size="437,159" url="ui://vwuvp1rvjtkpb2" autoSize="true">
       <relation target="" sidePair="left-left,bottom-bottom"/>
     </loader>
+    <text id="n10_sz4e" name="loadingStatus" xy="70,600" size="1040,30" font="ui://xsbz3guorrza1o" fontSize="22" color="#ffffff" align="left" vAlign="middle" autoSize="none" singleLine="true" strokeColor="#000000" strokeSize="1" text="">
+      <relation target="" sidePair="left-left,bottom-bottom"/>
+    </text>
   </displayList>
 </component>
