@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="pr0f3ssn">
+  <resources>
+    <component id="p0001" name="ProfessionPanel.xml" path="/ProfessionPanel/" exported="true"/>
+    <component id="p0002" name="ProfessionPanelContainer.xml" path="/ProfessionPanel/"/>
+    <component id="p0003" name="ProfessionChoice.xml" path="/ProfessionPanel/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="92,78" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver,4,disabled,5,selectedDisabled" selected="0"/>
+  <displayList>
+    <image id="pbtn01" name="tile" src="jtkp3s" xy="0,0" size="92,78"/>
+    <graph id="pbtn02" name="mark" xy="23,6" size="46,46" type="regular_polygon" sides="6" fillColor="#ff218fe1" lineSize="0"/>
+    <text id="pbtn03" name="markText" xy="23,9" size="46,40" font="font-normal" fontSize="28" bold="true" color="#ffffff" align="center" vAlign="middle" autoSize="none" singleLine="true" text="升"/>
+    <text id="pbtn04" name="title" xy="4,52" size="84,22" font="font-normal" fontSize="15" bold="true" color="#4d5963" align="center" vAlign="middle" autoSize="none" singleLine="true" text="转职"/>
+  </displayList>
+  <Button downEffect="scale" downEffectValue=".94"/>
+</component>

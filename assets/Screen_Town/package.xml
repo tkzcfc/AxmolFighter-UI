@@ -6,6 +6,7 @@
     <spine id="jtkp0" name="ui_npc_biaoqing_huanchong.skel" path="/Animation/" width="204" height="141" require="jtkp1,jtkp2" atlasNames="ui_npc_biaoqing_huanchong" anchor="101,70"/>
     <component id="jtkp6" name="MainMenu.xml" path="/Widgets/" exported="true"/>
     <component id="jtkp7" name="MenuButton.xml" path="/Widgets/"/>
+    <component id="jtkp8" name="ProfessionMenuButton.xml" path="/Widgets/"/>
     <image id="jtkp15" name="ui_zjm_caidan_baisedi_zhong.png" path="/Images/Menu/"/>
     <image id="jtkp16" name="ui_zjm_caidan_diban.png" path="/Images/Menu/"/>
     <image id="jtkp17" name="ui_zjm_caidan_touxiangdi.png" path="/Images/Menu/"/>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1280,720">
+  <displayList>
+    <graph id="prf001" name="shade" xy="0,0" size="1280,720" type="rect" lineSize="0" fillColor="#c9101822">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <component id="prf002" name="container" src="p0002" xy="80,40">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

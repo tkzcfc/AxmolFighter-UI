@@ -8,11 +8,7 @@
       <property target="n_normal" propertyId="1" value="ui://iejdjmxgjtkp3d"/>
       <property target="n_disable" propertyId="1" value="ui://iejdjmxgjtkp3c"/>
     </component>
-    <component id="n4_jtkp" name="equipButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="219,89">
-      <property target="n_press" propertyId="1" value="ui://iejdjmxgjtkp3h"/>
-      <property target="n_normal" propertyId="1" value="ui://iejdjmxgjtkp3g"/>
-      <property target="n_disable" propertyId="1" value="ui://iejdjmxgjtkp3f"/>
-    </component>
+    <component id="n4_jtkp" name="professionButton" src="jtkp8" fileName="Widgets/ProfessionMenuButton.xml" xy="219,89"/>
     <component id="n5_jtkp" name="partnerButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="313,89">
       <property target="n_press" propertyId="1" value="ui://iejdjmxgjtkp1z"/>
       <property target="n_normal" propertyId="1" value="ui://iejdjmxgjtkp1y"/>

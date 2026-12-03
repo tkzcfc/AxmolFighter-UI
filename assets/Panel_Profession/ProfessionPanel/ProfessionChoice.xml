@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="482,330" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver,4,disabled,5,selectedDisabled" selected="0"/>
+  <displayList>
+    <image id="prf201" name="cardFrame" src="su8j1j" pkg="xsbz3guo" xy="0,0" size="482,330"/>
+    <graph id="prf202" name="selectedTint" xy="12,12" size="458,306" type="rect" lineSize="0" fillColor="#3c7fba63">
+      <gearDisplay controller="button" pages="1,3"/>
+    </graph>
+    <text id="prf203" name="nameText" xy="34,28" size="290,40" font="font-title" fontSize="25" bold="true" color="#fff2cf" autoSize="shrink" singleLine="true" text="职业名称"/>
+    <text id="prf204" name="currentBadge" xy="338,34" size="108,28" font="font-normal" fontSize="15" bold="true" color="#ffe4a0" align="right" vAlign="middle" autoSize="none" singleLine="true" visible="false" text="当前职业"/>
+    <text id="prf205" name="descriptionText" xy="35,78" size="412,96" font="font-normal" fontSize="17" color="#d9e1ea" autoSize="none" leading="6" text="职业方向简介"/>
+    <text id="prf206" name="previewTitle" xy="35,187" size="210,26" font="font-normal" fontSize="16" color="#e6d6aa" autoSize="none" singleLine="true" text="技能预览"/>
+    <loader id="prf207" name="skillIcon0" xy="38,223" size="62,62" fill="scale" visible="false"/>
+    <loader id="prf208" name="skillIcon1" xy="112,223" size="62,62" fill="scale" visible="false"/>
+    <loader id="prf209" name="skillIcon2" xy="186,223" size="62,62" fill="scale" visible="false"/>
+    <text id="prf20a" name="previewHint" xy="274,228" size="165,54" font="font-normal" fontSize="15" color="#aab7c3" autoSize="none" leading="5" text="该方向的代表技能"/>
+  </displayList>
+  <Button mode="Check" downEffect="scale" downEffectValue=".98"/>
+</component>

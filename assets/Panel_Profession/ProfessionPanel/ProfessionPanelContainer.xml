@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1120,640">
+  <displayList>
+    <image id="prf101" name="frame" src="su8j1j" pkg="xsbz3guo" xy="0,0" size="1120,640"/>
+    <text id="prf102" name="titleText" xy="52,28" size="580,46" font="font-title" fontSize="32" bold="true" color="#fff2cf" autoSize="none" singleLine="true" text="转职"/>
+    <text id="prf103" name="currentText" xy="54,82" size="1008,34" font="font-normal" fontSize="19" color="#d9e1ea" autoSize="none" singleLine="true" text="当前职业："/>
+    <component id="prf104" name="choiceLeft" src="p0003" xy="54,142"/>
+    <component id="prf105" name="choiceRight" src="p0003" xy="584,142"/>
+    <text id="prf106" name="feedbackText" xy="58,500" size="700,34" font="font-normal" fontSize="18" color="#e6d6aa" autoSize="none" text="选择一个进阶方向，确认后即可转职。"/>
+    <text id="prf107" name="ruleText" xy="58,546" size="760,30" font="font-normal" fontSize="16" color="#9ca9b6" autoSize="none" singleLine="true" text="可反复更换，不需要等级条件或消耗。"/>
+    <component id="prf108" name="confirmButton" src="rrzaah" pkg="xsbz3guo" xy="862,518">
+      <Button title="确认转职"/>
+    </component>
+    <component id="prf109" name="closeButton" src="edc11c" pkg="xsbz3guo" xy="1038,18"/>
+  </displayList>
+</component>
