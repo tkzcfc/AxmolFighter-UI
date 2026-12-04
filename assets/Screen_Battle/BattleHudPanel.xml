@@ -16,5 +16,14 @@
     <component id="n4" name="joystick" src="j4stk" fileName="Widgets/Joystick.xml" pkg="xsbz3guo" xy="16,444" size="260,260">
       <relation target="" sidePair="left-left,bottom-bottom"/>
     </component>
+    <text id="n5" name="comboCount" xy="1012,96" size="240,44" fontSize="32" color="#ffe08a" align="right" vAlign="middle" autoSize="shrink" singleLine="true" strokeColor="#000000" strokeSize="1" text="" visible="false" touchable="false">
+      <relation target="" sidePair="right-right,top-top"/>
+    </text>
+    <text id="n6" name="comboGrade" xy="1012,142" size="240,28" fontSize="20" color="#ffffff" align="right" vAlign="middle" autoSize="shrink" singleLine="true" strokeColor="#000000" strokeSize="1" text="" visible="false" touchable="false">
+      <relation target="" sidePair="right-right,top-top"/>
+    </text>
+    <text id="n7" name="comboExperience" xy="1012,174" size="240,24" fontSize="16" color="#ffe08a" align="right" vAlign="middle" autoSize="shrink" singleLine="true" strokeColor="#000000" strokeSize="1" text="" visible="false" touchable="false">
+      <relation target="" sidePair="right-right,top-top"/>
+    </text>
   </displayList>
 </component>
