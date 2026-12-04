@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1280,720" opaque="true">
+  <controller name="revive" pages="0,available,1,unavailable" selected="0"/>
+  <displayList>
+    <graph id="n0_brcv" name="mask" xy="0,0" size="1280,720" type="rect" lineSize="0" fillColor="#b3000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <image id="n1_brcv" name="cardBg" src="edc1o" fileName="Images/img_frame_bg.png" pkg="xsbz3guo" xy="320,120" size="640,480" group="n2_brcv" touchable="false"/>
+    <text id="n3_brcv" name="txtTitle" xy="360,154" size="560,64" group="n2_brcv" font="ui://xsbz3guorrza1n" fontSize="42" color="#f2d38a" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" strokeSize="2" text="你已倒下" touchable="false"/>
+    <text id="n4_brcv" name="txtDescription" xy="360,242" size="560,60" group="n2_brcv" font="ui://xsbz3guorrza1o" fontSize="22" color="#e0e0e0" align="center" vAlign="middle" autoSize="none" text="复活后可继续战斗，也可返回城镇。" touchable="false"/>
+    <text id="n5_brcv" name="txtRevivesLabel" xy="400,322" size="260,48" group="n2_brcv" font="ui://xsbz3guorrza1o" fontSize="22" color="#c8c8c8" vAlign="middle" autoSize="none" text="已用复活次数" touchable="false"/>
+    <text id="n6_brcv" name="txtRevives" xy="660,322" size="220,48" group="n2_brcv" font="ui://xsbz3guorrza1o" fontSize="32" color="#f2d38a" align="right" vAlign="middle" autoSize="none" text="0 / 3" touchable="false"/>
+    <component id="n7_brcv" name="btnReturn" src="edc1y" fileName="Widgets/ButtonGeneral.xml" pkg="xsbz3guo" xy="400,440" size="220,56" group="n2_brcv">
+      <gearXY controller="revive" pages="0,1" values="400,440|530,440"/>
+      <Button title="返回城镇" titleFontSize="22"/>
+    </component>
+    <component id="n8_brcv" name="btnRevive" src="edc1y" fileName="Widgets/ButtonGeneral.xml" pkg="xsbz3guo" xy="660,440" size="220,56" group="n2_brcv">
+      <Button title="复活" titleFontSize="22"/>
+    </component>
+    <group id="n2_brcv" name="card" xy="320,120" size="640,480" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+  </displayList>
+  <transition name="fadeIn" frameRate="30">
+    <item time="0" type="Alpha" target="n2_brcv" tween="true" startValue="0" endValue="1" duration="10" ease="Sine.Out"/>
+  </transition>
+</component>
