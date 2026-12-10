@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="512,520">
+  <displayList>
+    <graph id="n0_dtl" name="bg" xy="0,0" size="512,520" type="rect" lineSize="1" lineColor="#ff48515c" fillColor="#ff1c2634" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <graph id="n1_dtl" name="accent" xy="0,0" size="3,112" type="rect" lineSize="0" fillColor="#ffe1bd75" touchable="false"/>
+    <text id="n2_dtl" name="chapterName" xy="28,28" size="456,32" font="ui://xsbz3guorrza1o" fontSize="20" color="#aebdce" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <text id="n3_dtl" name="copyName" xy="28,84" size="456,116" font="ui://xsbz3guorrza1n" fontSize="42" color="#fff1d5" vAlign="middle" autoSize="shrink" singleLine="false" text="" touchable="false"/>
+    <text id="n4_dtl" name="recommendText" xy="28,244" size="456,36" font="ui://xsbz3guorrza1o" fontSize="22" color="#d8c49b" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <graph id="n5_dtl" name="actionRule" xy="28,320" size="456,1" type="rect" lineSize="0" fillColor="#ff3c4857" touchable="false"/>
+    <component id="n6_dtl" name="btnStart" src="rrzaah" fileName="Widgets/ButtonYes.xml" pkg="xsbz3guo" xy="28,348" size="456,64">
+      <Button title="开始"/>
+    </component>
+    <component id="n7_dtl" name="btnPractice" src="prct0006" fileName="PracticeButton.xml" xy="28,432" size="456,56">
+      <Button title="离线练习"/>
+    </component>
+  </displayList>
+</component>

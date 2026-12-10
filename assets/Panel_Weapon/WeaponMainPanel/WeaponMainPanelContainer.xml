@@ -31,5 +31,7 @@
     <component id="n10_wpn" name="btnFormPreview" src="rrzaah" fileName="Widgets/ButtonYes.xml" pkg="xsbz3guo" xy="640,680">
       <Button title="形态预览"/>
     </component>
+    <component id="n11_art1" name="artifactSlot1" src="wpn5" fileName="WeaponMainPanel/WeaponArtifactSlot.xml" xy="1176,404" size="88,88"/>
+    <component id="n12_art2" name="artifactSlot2" src="wpn5" fileName="WeaponMainPanel/WeaponArtifactSlot.xml" xy="1176,508" size="88,88"/>
   </displayList>
 </component>

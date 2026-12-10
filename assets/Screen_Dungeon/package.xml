@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="dngn7c4q">
+  <resources>
+    <component id="dspp0001" name="DungeonSelectPanel.xml" path="/" exported="true"/>
+    <component id="dspc0002" name="DungeonSelectPanelContainer.xml" path="/" exported="true"/>
+    <component id="chpi0003" name="ChapterItem.xml" path="/" exported="true"/>
+    <component id="copy0004" name="CopyItem.xml" path="/" exported="true"/>
+    <component id="detl0005" name="DungeonDetail.xml" path="/" exported="true"/>
+    <component id="prct0006" name="PracticeButton.xml" path="/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

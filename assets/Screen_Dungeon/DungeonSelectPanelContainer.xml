@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1280,720">
+  <displayList>
+    <graph id="n0_dsc" name="headerBg" xy="0,0" size="1280,112" type="rect" lineSize="0" fillColor="#ff161e2a" touchable="false"/>
+    <graph id="n1_dsc" name="headerRule" xy="48,112" size="1184,1" type="rect" lineSize="0" fillColor="#ff34404e" touchable="false"/>
+    <graph id="n2_dsc" name="titleAccent" xy="176,88" size="40,3" type="rect" lineSize="0" fillColor="#ffe1bd75" touchable="false"/>
+    <text id="n3_dsc" name="title" xy="176,30" size="1008,48" font="ui://xsbz3guorrza1n" fontSize="36" color="#fff1d5" vAlign="middle" autoSize="none" singleLine="true" text="副本选择" touchable="false"/>
+    <graph id="n4_dsc" name="chapterBack" xy="40,140" size="264,520" type="rect" lineSize="1" lineColor="#ff2b3644" fillColor="#ff131b26" touchable="false"/>
+    <graph id="n5_dsc" name="copyBack" xy="312,140" size="384,520" type="rect" lineSize="1" lineColor="#ff2b3644" fillColor="#ff131b26" touchable="false"/>
+    <list id="n6_dsc" name="chapterList" xy="48,148" size="248,504" layout="column" overflow="scroll" scroll="vertical" scrollBar="hidden" lineGap="8" defaultItem="ui://dngn7c4qchpi0003" autoItemSize="true" autoClearItems="true"/>
+    <list id="n7_dsc" name="copyList" xy="320,148" size="368,504" layout="column" overflow="scroll" scroll="vertical" scrollBar="hidden" lineGap="10" defaultItem="ui://dngn7c4qcopy0004" autoItemSize="true" autoClearItems="true"/>
+    <component id="n8_dsc" name="detail" src="detl0005" fileName="DungeonDetail.xml" xy="720,140" size="512,520"/>
+    <text id="n9_dsc" name="emptyText" xy="72,324" size="1136,72" font="ui://xsbz3guorrza1o" fontSize="26" color="#c9d3df" align="center" vAlign="middle" autoSize="shrink" singleLine="false" text="" visible="false" touchable="false"/>
+  </displayList>
+</component>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="456,56" pivot="0.5,0.5" extention="Button">
+  <displayList>
+    <graph id="n0_prc" name="bg" xy="0,0" size="456,56" type="rect" lineSize="1" lineColor="#ff6d7d91" fillColor="#ff1c2634" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n1_prc" name="title" xy="20,0" size="416,56" font="ui://xsbz3guorrza1o" fontSize="22" color="#dce5ef" align="center" vAlign="middle" autoSize="none" singleLine="true" text="离线练习" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+  <Button sound="ui://xsbz3guorrzaa4" downEffect="scale" downEffectValue=".95"/>
+</component>

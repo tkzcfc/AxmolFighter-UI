@@ -34,6 +34,12 @@
       <property target="n_normal" propertyId="1" value="ui://iejdjmxgjtkp1d"/>
       <property target="n_disable" propertyId="1" value="ui://iejdjmxgjtkp1c"/>
     </component>
+    <component id="n22_dngn" name="dungeonButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="31,249" size="92,78">
+      <property target="n_press" propertyId="1" value=""/>
+      <property target="n_normal" propertyId="1" value=""/>
+      <property target="n_disable" propertyId="1" value=""/>
+    </component>
+    <text id="n23_dngn" name="dungeonButtonLabel" xy="31,249" size="92,78" font="ui://xsbz3guorrza1o" fontSize="22" bold="true" color="#4d5963" align="center" vAlign="middle" autoSize="none" singleLine="true" text="副本" touchable="false"/>
     <image id="n13_ilnm" name="n13" src="jtkp17" fileName="Images/Menu/ui_zjm_caidan_touxiangdi.png" xy="31,21"/>
     <loader id="n16_ilnm" name="loaderHeadIcon" xy="83,25" size="186,88" scale="0.55,0.55" url="ui://37kbt1d9ilnmj7" autoSize="true"/>
     <text id="n17_ilnm" name="nameText" xy="189,24" size="144,29" font="ui://xsbz3guomwfiaz" fontSize="20" color="#ffffff" autoClearText="true" text="我是名称几个字"/>

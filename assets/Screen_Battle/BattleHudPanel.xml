@@ -10,6 +10,10 @@
     <component id="n2" name="pauseButton" src="u2pse" xy="425,0" size="430,54" fileName="PauseButton.xml">
       <relation target="" sidePair="center-center,top-top"/>
     </component>
+    <component id="n11_auto" name="autoButton" src="edc1y" fileName="Widgets/ButtonGeneral.xml" pkg="xsbz3guo" xy="880,4" size="128,48">
+      <relation target="" sidePair="center-center,top-top"/>
+      <Button title="自动：关"/>
+    </component>
     <component id="n3" name="skillPad" src="s9pad" xy="816,224" size="448,480" fileName="SkillPad.xml">
       <relation target="" sidePair="right-right,bottom-bottom"/>
     </component>
@@ -25,5 +29,14 @@
     <text id="n7" name="comboExperience" xy="1012,174" size="240,24" fontSize="16" color="#ffe08a" align="right" vAlign="middle" autoSize="shrink" singleLine="true" strokeColor="#000000" strokeSize="1" text="" visible="false" touchable="false">
       <relation target="" sidePair="right-right,top-top"/>
     </text>
+    <component id="n8_btxt" name="battleText" src="btxt5" fileName="BattleTextPresentation.xml" xy="0,0" size="1280,720" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <component id="n9_art1" name="artifact1" src="q0skl" xy="1088,64" size="88,88" fileName="SkillButton.xml">
+      <relation target="" sidePair="right-right,top-top"/>
+    </component>
+    <component id="n10_art2" name="artifact2" src="q0skl" xy="1184,64" size="88,88" fileName="SkillButton.xml">
+      <relation target="" sidePair="right-right,top-top"/>
+    </component>
   </displayList>
 </component>

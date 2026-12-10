@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="620,420" opaque="true">
+  <controller name="mode" pages="0,unselected,1,run,2,walkThenRun" selected="0"/>
+  <displayList>
+    <image id="n0_crm" name="frame" src="su8j1j" pkg="xsbz3guo" xy="0,0" size="620,420" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n1_crm" name="titleText" xy="32,18" size="480,38" touchable="false" font="ui://xsbz3guorrza1n" fontSize="28" color="#fff2cf" autoSize="none" text="移动方式"/>
+    <component id="n2_crm" name="closeButton" src="edc11c" pkg="xsbz3guo" xy="544,10" size="60,60">
+      <relation target="" sidePair="right-right,top-top"/>
+    </component>
+    <component id="n3_crm" name="runChoice" src="mwfib0" pkg="xsbz3guo" xy="36,92" size="170,50">
+      <Button title="直接跑动"/>
+    </component>
+    <text id="n4_crm" name="runDescription" xy="228,88" size="352,52" touchable="false" font="ui://xsbz3guorrza1o" fontSize="20" color="#d9e1ea" autoSize="none" text="按住方向即可跑动。"/>
+    <text id="n5_crm" name="runSelected" xy="40,144" size="160,20" touchable="false" font="ui://xsbz3guorrza1o" fontSize="18" color="#ffe4a0" autoSize="none" text="已选择">
+      <gearDisplay controller="mode" pages="1"/>
+    </text>
+    <component id="n6_crm" name="walkThenRunChoice" src="mwfib0" pkg="xsbz3guo" xy="36,174" size="170,50">
+      <Button title="先走后跑"/>
+    </component>
+    <text id="n7_crm" name="walkDescription" xy="228,170" size="352,58" touchable="false" font="ui://xsbz3guorrza1o" fontSize="20" color="#d9e1ea" autoSize="none" text="先行走，快速再按同一方向后跑动。"/>
+    <text id="n8_crm" name="walkSelected" xy="40,226" size="160,20" touchable="false" font="ui://xsbz3guorrza1o" fontSize="18" color="#ffe4a0" autoSize="none" text="已选择">
+      <gearDisplay controller="mode" pages="2"/>
+    </text>
+    <text id="n9_crm" name="applyNote" xy="36,256" size="548,44" touchable="false" font="ui://xsbz3guorrza1o" fontSize="18" color="#e6d6aa" autoSize="none" text="保存后，下次进入城镇或本地战斗时生效。">
+      <relation target="" sidePair="bottom-bottom"/>
+    </text>
+    <text id="n10_crm" name="statusText" xy="36,304" size="548,26" touchable="false" font="ui://xsbz3guorrza1o" fontSize="18" color="#e6d6aa" autoSize="none" text="">
+      <relation target="" sidePair="bottom-bottom"/>
+    </text>
+    <component id="n11_crm" name="cancelButton" src="mwfib0" pkg="xsbz3guo" xy="124,350" size="170,50">
+      <relation target="" sidePair="bottom-bottom"/>
+      <Button title="取消"/>
+    </component>
+    <component id="n12_crm" name="saveButton" src="mwfib0" pkg="xsbz3guo" xy="326,350" size="170,50" touchable="false" grayed="true">
+      <relation target="" sidePair="bottom-bottom"/>
+      <Button title="保存"/>
+    </component>
+  </displayList>
+</component>

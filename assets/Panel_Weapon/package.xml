@@ -6,6 +6,7 @@
     <component id="wpn2" name="WeaponItem.xml" path="/WeaponMainPanel/" exported="true"/>
     <component id="wpn3" name="WeaponSkillPreviewDialog.xml" path="/WeaponMainPanel/" exported="true"/>
     <component id="wpn4" name="WeaponFormPreviewDialog.xml" path="/WeaponMainPanel/" exported="true"/>
+    <component id="wpn5" name="WeaponArtifactSlot.xml" path="/WeaponMainPanel/" exported="true"/>
   </resources>
   <publish name=""/>
 </packageDescription>

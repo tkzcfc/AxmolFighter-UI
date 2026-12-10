@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="88,88" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <graph id="n0_art" name="n0" xy="0,0" size="88,88" type="rect" lineSize="1" lineColor="#ff555555" fillColor="#ff1e2230">
+      <gearDisplay controller="button" pages="1,3"/>
+    </graph>
+    <graph id="n1_art" name="n1" xy="0,0" size="88,88" type="rect" lineSize="1" lineColor="#ff888888" fillColor="#ff2a2e38">
+      <gearDisplay controller="button" pages="0,2"/>
+    </graph>
+    <loader id="n2_art" name="icon" xy="8,8" size="72,72" align="center" vAlign="middle" fill="scale" clearOnPublish="true"/>
+  </displayList>
+  <Button mode="Common"/>
+</component>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="368,72" overflow="hidden" extention="Button">
+  <displayList>
+    <graph id="n0_cpy" name="bg" xy="0,0" size="368,72" type="rect" lineSize="0" fillColor="#ff1b2533" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <graph id="n1_cpy" name="selection" xy="0,0" size="368,72" type="rect" lineSize="2" lineColor="#ffe1bd75" fillColor="#ff33312c" visible="false" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n2_cpy" name="label" xy="24,14" size="320,44" font="ui://xsbz3guorrza1o" fontSize="28" color="#f3f5f8" vAlign="middle" autoSize="none" singleLine="true" text="" touchable="false">
+      <relation target="" sidePair="width-width"/>
+    </text>
+  </displayList>
+  <Button mode="Radio"/>
+</component>

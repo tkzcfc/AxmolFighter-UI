@@ -3,6 +3,7 @@
   <resources>
     <component id="pi8u2" name="GameScreen.xml" path="/" exported="true"/>
     <component id="k3hpa" name="BattleHudPanel.xml" path="/" exported="true"/>
+    <component id="btxt5" name="BattleTextPresentation.xml" path="/" exported="true"/>
     <component id="brsl0" name="BattleResultPanel.xml" path="/" exported="true"/>
     <component id="brcv0" name="BattleRecoveryPanel.xml" path="/" exported="true"/>
     <component id="m8ctr" name="BattleHudPanelContainer.xml" path="/" exported="true"/>
