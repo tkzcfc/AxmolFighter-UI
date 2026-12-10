@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="480,56" opaque="false">
+  <displayList>
+    <graph id="n0_tmi" name="rowBg" xy="0,0" size="480,56" type="rect" lineSize="0" fillColor="#ff202f3f" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n1_tmi" name="leaderMark" xy="8,16" size="40,24" font="ui://xsbz3guorrza1o" fontSize="15" color="#e1bd75" align="center" vAlign="middle" autoSize="none" singleLine="true" text="队长" visible="false" touchable="false"/>
+    <text id="n2_tmi" name="memberNameText" xy="60,5" size="242,28" font="ui://xsbz3guorrza1o" fontSize="19" color="#f3f5f8" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false">
+      <relation target="" sidePair="width-width"/>
+    </text>
+    <text id="n3_tmi" name="memberStatusText" xy="60,32" size="242,20" font="ui://xsbz3guorrza1o" fontSize="15" color="#b0bfce" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false">
+      <relation target="" sidePair="width-width"/>
+    </text>
+    <component id="n4_tmi" name="transferCaptainButton" src="edc1y" pkg="xsbz3guo" xy="324,6" size="144,44" visible="false">
+      <relation target="" sidePair="right-right"/>
+      <Button title="转让队长" titleFontSize="18"/>
+    </component>
+  </displayList>
+</component>

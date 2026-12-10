@@ -38,5 +38,8 @@
     <component id="n10_art2" name="artifact2" src="q0skl" xy="1184,64" size="88,88" fileName="SkillButton.xml">
       <relation target="" sidePair="right-right,top-top"/>
     </component>
+    <component id="n12_party" name="partyHud" src="ph0001" fileName="PartyHud.xml" xy="16,192" size="244,160" visible="false" touchable="false">
+      <relation target="" sidePair="left-left,top-top"/>
+    </component>
   </displayList>
 </component>

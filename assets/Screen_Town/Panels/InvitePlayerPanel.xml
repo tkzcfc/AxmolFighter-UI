@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="624,488" opaque="true">
+  <controller name="load" pages="0,ready,1,loading,2,empty,3,error" selected="0"/>
+  <displayList>
+    <image id="n0_tip" name="panelBg" src="su8j1j" fileName="Images/img_frame_bg_2.png" pkg="xsbz3guo" xy="0,0" size="624,488" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n1_tip" name="titleText" xy="24,16" size="510,40" font="ui://xsbz3guorrza1n" fontSize="28" color="#fff1d5" vAlign="middle" autoSize="none" singleLine="true" text="邀请同城玩家" touchable="false"/>
+    <component id="n2_tip" name="closeButton" src="edc11c" pkg="xsbz3guo" xy="556,8" size="60,60"/>
+    <text id="n3_tip" name="eligibilityText" xy="24,72" size="576,30" font="ui://xsbz3guorrza1o" fontSize="18" color="#b0bfce" vAlign="middle" autoSize="shrink" singleLine="true" text="本城在线 · 尚未加入队伍" touchable="false"/>
+    <graph id="n4_tip" name="playerListBg" xy="16,112" size="592,320" type="rect" lineSize="1" lineColor="#ff34404e" fillColor="#ff101822" touchable="false"/>
+    <list id="n5_tip" name="onlinePlayerList" xy="24,120" size="576,304" layout="column" overflow="scroll" scroll="vertical" scrollBar="hidden" lineGap="6" defaultItem="ui://iejdjmxgtm0011" autoItemSize="true" autoClearItems="true" selectionMode="none">
+      <gearDisplay controller="load" pages="0"/>
+    </list>
+    <text id="n6_tip" name="emptyPlayersText" xy="44,232" size="536,72" font="ui://xsbz3guorrza1o" fontSize="18" color="#b0bfce" align="center" vAlign="middle" autoSize="shrink" text="当前没有可邀请的玩家" touchable="false">
+      <gearDisplay controller="load" pages="1,2,3"/>
+      <gearText controller="load" pages="1,2,3" values="正在获取玩家列表…|当前没有可邀请的玩家|玩家列表暂时无法获取"/>
+    </text>
+    <component id="n7_tip" name="refreshPlayersButton" src="edc1y" pkg="xsbz3guo" xy="24,436" size="136,44">
+      <Button title="刷新列表" titleFontSize="18"/>
+    </component>
+    <text id="n8_tip" name="inviteStatusText" xy="176,436" size="424,44" font="ui://xsbz3guorrza1o" fontSize="17" color="#e1bd75" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+  </displayList>
+</component>

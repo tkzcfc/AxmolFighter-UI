@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="976,416" opaque="false">
+  <controller name="load" pages="0,ready,1,loading,2,empty,3,error" selected="0"/>
+  <displayList>
+    <graph id="n0_tbv" name="teamListBg" xy="0,0" size="432,416" type="rect" lineSize="1" lineColor="#ff34404e" fillColor="#ff101822" touchable="false"/>
+    <text id="n1_tbv" name="teamListTitle" xy="16,10" size="260,30" font="ui://xsbz3guorrza1o" fontSize="21" color="#fff1d5" vAlign="middle" autoSize="none" singleLine="true" text="本城队伍" touchable="false"/>
+    <list id="n2_tbv" name="teamList" xy="8,48" size="416,304" layout="column" overflow="scroll" scroll="vertical" scrollBar="hidden" lineGap="6" defaultItem="ui://iejdjmxgtm0003" autoItemSize="true" autoClearItems="true">
+      <gearDisplay controller="load" pages="0"/>
+    </list>
+    <text id="n3_tbv" name="emptyListText" xy="28,168" size="376,64" font="ui://xsbz3guorrza1o" fontSize="18" color="#b0bfce" align="center" vAlign="middle" autoSize="shrink" text="当前城镇没有可加入的队伍" touchable="false">
+      <gearDisplay controller="load" pages="1,2,3"/>
+      <gearText controller="load" pages="1,2,3" values="正在获取队伍列表…|当前城镇没有可加入的队伍|队伍列表暂时无法获取"/>
+    </text>
+    <component id="n4_tbv" name="refreshButton" src="edc1y" pkg="xsbz3guo" xy="8,364" size="128,44">
+      <Button title="刷新" titleFontSize="18"/>
+    </component>
+    <component id="n5_tbv" name="teamDetail" src="tm0002" fileName="Panels/TeamDetailPanel.xml" xy="448,0" size="520,416"/>
+  </displayList>
+</component>

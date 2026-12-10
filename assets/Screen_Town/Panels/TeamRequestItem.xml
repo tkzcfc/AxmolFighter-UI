@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="472,96" opaque="false">
+  <controller name="state" pages="0,pending,1,processing,2,approved,3,rejected,4,expired" selected="0"/>
+  <displayList>
+    <graph id="n0_tri" name="rowBg" xy="0,0" size="472,96" type="rect" lineSize="0" fillColor="#ff202f3f" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n1_tri" name="applicantNameText" xy="12,7" size="444,27" font="ui://xsbz3guorrza1o" fontSize="19" color="#f3f5f8" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <text id="n2_tri" name="requestTimeText" xy="12,52" size="200,26" font="ui://xsbz3guorrza1o" fontSize="15" color="#b0bfce" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <component id="n3_tri" name="rejectRequestButton" src="edc1y" pkg="xsbz3guo" xy="244,44" size="100,44">
+      <gearDisplay controller="state" pages="0"/>
+      <Button title="拒绝" titleFontSize="16"/>
+    </component>
+    <component id="n4_tri" name="approveRequestButton" src="edc1y" pkg="xsbz3guo" xy="356,44" size="104,44">
+      <gearDisplay controller="state" pages="0"/>
+      <Button title="同意" titleFontSize="16"/>
+    </component>
+    <text id="n5_tri" name="requestStateText" xy="224,44" size="236,44" font="ui://xsbz3guorrza1o" fontSize="16" color="#e1bd75" align="right" vAlign="middle" autoSize="shrink" singleLine="true" text="处理中…" touchable="false">
+      <gearDisplay controller="state" pages="1,2,3,4"/>
+      <gearText controller="state" pages="1,2,3,4" values="处理中…|已同意|已拒绝|已失效"/>
+    </text>
+  </displayList>
+</component>

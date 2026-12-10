@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="520,416" opaque="false">
+  <controller name="selection" pages="0,empty,1,selected" selected="0"/>
+  <controller name="join" pages="0,available,1,pending,2,unavailable,3,submitting" selected="0"/>
+  <displayList>
+    <graph id="n0_td" name="panelBg" xy="0,0" size="520,416" type="rect" lineSize="1" lineColor="#ff34404e" fillColor="#ff172330" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n1_td" name="emptyText" xy="28,134" size="464,104" font="ui://xsbz3guorrza1o" fontSize="22" color="#b0bfce" align="center" vAlign="middle" autoSize="none" text="选择一支队伍，查看成员" touchable="false">
+      <gearDisplay controller="selection" pages="0"/>
+    </text>
+    <text id="n2_td" name="teamNameText" xy="20,16" size="350,34" group="n9_td" font="ui://xsbz3guorrza1o" fontSize="26" color="#fff1d5" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <text id="n3_td" name="memberCountText" xy="374,20" size="126,28" group="n9_td" font="ui://xsbz3guorrza1o" fontSize="18" color="#e1bd75" align="right" vAlign="middle" autoSize="none" singleLine="true" text="" touchable="false"/>
+    <text id="n4_td" name="leaderNameText" xy="20,56" size="480,28" group="n9_td" font="ui://xsbz3guorrza1o" fontSize="18" color="#c7d1dc" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <graph id="n5_td" name="memberListBg" xy="16,96" size="488,248" group="n9_td" type="rect" lineSize="1" lineColor="#ff34404e" fillColor="#ff101822" touchable="false"/>
+    <list id="n6_td" name="memberList" xy="20,100" size="480,240" group="n9_td" layout="column" overflow="scroll" scroll="vertical" scrollBar="hidden" lineGap="4" defaultItem="ui://iejdjmxgtm0004" autoItemSize="true" autoClearItems="true" selectionMode="none"/>
+    <component id="n7_td" name="requestToJoinButton" src="edc1y" pkg="xsbz3guo" xy="176,356" size="168,44" group="n9_td">
+      <gearDisplay controller="join" pages="0"/>
+      <Button title="申请加入"/>
+    </component>
+    <text id="n8_td" name="requestStatusText" xy="20,356" size="480,44" group="n9_td" font="ui://xsbz3guorrza1o" fontSize="18" color="#e1bd75" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="已申请，等待队长同意" touchable="false">
+      <gearDisplay controller="join" pages="1,2,3"/>
+      <gearText controller="join" pages="1,2,3" values="已申请，等待队长同意|暂时无法加入该队伍|正在提交申请…"/>
+    </text>
+    <group id="n9_td" name="selectedContent" xy="16,16" size="488,384" advanced="true">
+      <gearDisplay controller="selection" pages="1"/>
+    </group>
+  </displayList>
+</component>

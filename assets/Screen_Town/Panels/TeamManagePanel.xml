@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="976,416" opaque="false">
+  <controller name="membership" pages="0,none,1,member,2,captain" selected="0"/>
+  <displayList>
+    <graph id="n0_tmp" name="memberPaneBg" xy="0,0" size="472,416" type="rect" lineSize="1" lineColor="#ff34404e" fillColor="#ff101822" touchable="false"/>
+    <graph id="n1_tmp" name="requestPaneBg" xy="488,0" size="488,416" type="rect" lineSize="1" lineColor="#ff34404e" fillColor="#ff101822" touchable="false"/>
+    <text id="n2_tmp" name="teamNameText" xy="16,10" size="280,30" group="n11_tmp" font="ui://xsbz3guorrza1o" fontSize="21" color="#fff1d5" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <text id="n3_tmp" name="memberCountText" xy="320,10" size="136,30" group="n11_tmp" font="ui://xsbz3guorrza1o" fontSize="18" color="#e1bd75" align="right" vAlign="middle" autoSize="none" singleLine="true" text="" touchable="false"/>
+    <list id="n4_tmp" name="memberList" xy="8,50" size="456,272" group="n11_tmp" layout="column" overflow="scroll" scroll="vertical" scrollBar="hidden" lineGap="6" defaultItem="ui://iejdjmxgtm0004" autoItemSize="true" autoClearItems="true" selectionMode="none"/>
+    <component id="n5_tmp" name="leaveTeamButton" src="edc1y" pkg="xsbz3guo" xy="8,340" size="160,44" group="n11_tmp">
+      <Button title="退出队伍"/>
+    </component>
+    <component id="n6_tmp" name="invitePlayersButton" src="edc1y" pkg="xsbz3guo" xy="176,340" size="280,44">
+      <gearDisplay controller="membership" pages="2"/>
+      <Button title="邀请同城玩家" titleFontSize="18"/>
+    </component>
+    <component id="n7_tmp" name="joinRequestPanel" src="tm0009" fileName="Panels/JoinRequestPanel.xml" xy="488,0" size="488,416" group="n12_tmp"/>
+    <text id="n8_tmp" name="manageStatusText" xy="8,390" size="456,24" font="ui://xsbz3guorrza1o" fontSize="16" color="#e1bd75" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <text id="n9_tmp" name="noTeamText" xy="32,152" size="408,88" font="ui://xsbz3guorrza1o" fontSize="21" color="#b0bfce" align="center" vAlign="middle" autoSize="none" text="尚未加入队伍" touchable="false">
+      <gearDisplay controller="membership" pages="0"/>
+    </text>
+    <text id="n10_tmp" name="captainOnlyText" xy="520,152" size="424,88" font="ui://xsbz3guorrza1o" fontSize="20" color="#b0bfce" align="center" vAlign="middle" autoSize="none" text="由队长邀请玩家并处理入队申请" touchable="false">
+      <gearDisplay controller="membership" pages="0,1"/>
+    </text>
+    <group id="n11_tmp" name="rosterContent" xy="8,10" size="456,374" advanced="true">
+      <gearDisplay controller="membership" pages="1,2"/>
+    </group>
+    <group id="n12_tmp" name="approvalContent" xy="488,0" size="488,416" advanced="true">
+      <gearDisplay controller="membership" pages="2"/>
+    </group>
+  </displayList>
+</component>

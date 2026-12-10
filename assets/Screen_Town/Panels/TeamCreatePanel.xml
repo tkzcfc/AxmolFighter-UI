@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="976,416" opaque="false">
+  <controller name="state" pages="0,idle,1,submitting,2,error,3,unavailable" selected="0"/>
+  <displayList>
+    <graph id="n0_tcp" name="contentBg" xy="0,0" size="976,416" type="rect" lineSize="1" lineColor="#ff34404e" fillColor="#ff172330" touchable="false"/>
+    <text id="n1_tcp" name="teamNameLabel" xy="40,48" size="240,32" font="ui://xsbz3guorrza1o" fontSize="22" color="#fff1d5" vAlign="middle" autoSize="none" singleLine="true" text="队伍名称" touchable="false"/>
+    <component id="n2_tcp" name="teamNameInput" src="su8j1i" fileName="Widgets/InputBoxGeneral.xml" pkg="xsbz3guo" xy="40,92" size="438,48">
+      <property target="title" propertyId="0" value=""/>
+      <property target="textTip" propertyId="0" value=""/>
+    </component>
+    <text id="n3_tcp" name="createHintText" xy="40,158" size="896,52" font="ui://xsbz3guorrza1o" fontSize="18" color="#b0bfce" vAlign="middle" autoSize="shrink" text="创建后你将成为队长，可邀请同城玩家加入。" touchable="false"/>
+    <component id="n4_tcp" name="createTeamButton" src="edc1y" pkg="xsbz3guo" xy="40,232" size="192,48">
+      <gearDisplay controller="state" pages="0,2"/>
+      <Button title="创建队伍"/>
+    </component>
+    <text id="n5_tcp" name="createStatusText" xy="40,296" size="896,40" font="ui://xsbz3guorrza1o" fontSize="18" color="#e1bd75" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false">
+      <gearText controller="state" pages="0,1,2,3" values="|正在创建队伍…|创建失败，请重试|你已加入队伍"/>
+    </text>
+  </displayList>
+</component>

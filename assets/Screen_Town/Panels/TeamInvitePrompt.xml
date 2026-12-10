@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="520,312" opaque="true">
+  <controller name="state" pages="0,pending,1,processing,2,expired,3,error" selected="0"/>
+  <displayList>
+    <image id="n0_tpr" name="panelBg" src="su8j1j" fileName="Images/img_frame_bg_2.png" pkg="xsbz3guo" xy="0,0" size="520,312" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n1_tpr" name="titleText" xy="24,18" size="412,38" font="ui://xsbz3guorrza1n" fontSize="27" color="#fff1d5" vAlign="middle" autoSize="none" singleLine="true" text="组队邀请" touchable="false"/>
+    <component id="n8_tpr" name="closeButton" src="edc11c" pkg="xsbz3guo" xy="452,8" size="60,60"/>
+    <text id="n2_tpr" name="leaderNameText" xy="32,88" size="456,36" font="ui://xsbz3guorrza1o" fontSize="25" color="#f3f5f8" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <text id="n3_tpr" name="invitationText" xy="32,136" size="456,40" font="ui://xsbz3guorrza1o" fontSize="20" color="#c7d1dc" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="邀请你加入队伍" touchable="false"/>
+    <text id="n4_tpr" name="teamNameText" xy="32,178" size="456,30" font="ui://xsbz3guorrza1o" fontSize="20" color="#e1bd75" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <text id="n5_tpr" name="invitationStatusText" xy="32,212" size="456,28" font="ui://xsbz3guorrza1o" fontSize="17" color="#e1bd75" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false">
+      <gearDisplay controller="state" pages="1,2,3"/>
+      <gearText controller="state" pages="1,2,3" values="正在处理…|邀请已失效|暂时无法处理邀请，请重试"/>
+    </text>
+    <component id="n6_tpr" name="rejectInviteButton" src="edc1y" pkg="xsbz3guo" xy="88,252" size="156,44">
+      <gearDisplay controller="state" pages="0,3"/>
+      <Button title="拒绝"/>
+    </component>
+    <component id="n7_tpr" name="acceptInviteButton" src="edc1y" pkg="xsbz3guo" xy="276,252" size="156,44">
+      <gearDisplay controller="state" pages="0,3"/>
+      <Button title="接受邀请"/>
+    </component>
+  </displayList>
+</component>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="244,44" opaque="false">
+  <controller name="state" pages="0,alive,1,down,2,disconnected" selected="0"/>
+  <displayList>
+    <graph id="n0_phi" name="rowBg" xy="0,0" size="244,44" type="rect" lineSize="0" fillColor="#b3152330" touchable="false"/>
+    <loader id="n1_phi" name="portrait" xy="4,4" size="36,36" align="center" vAlign="middle" fill="scale" clearOnPublish="true" touchable="false"/>
+    <text id="n2_phi" name="memberNameText" xy="48,0" size="188,26" font="ui://xsbz3guorrza1o" fontSize="18" color="#ffffff" vAlign="middle" autoSize="shrink" singleLine="true" strokeColor="#000000" strokeSize="1" text="" touchable="false"/>
+    <component id="n3_phi" name="hpBar" src="ph0003" fileName="PartyHpBar.xml" xy="48,30" size="188,8" touchable="false">
+      <gearDisplay controller="state" pages="0"/>
+      <ProgressBar value="0" max="100"/>
+    </component>
+    <text id="n4_phi" name="statusText" xy="48,24" size="188,18" font="ui://xsbz3guorrza1o" fontSize="14" color="#e6a69c" vAlign="middle" autoSize="shrink" singleLine="true" text="已倒下" touchable="false">
+      <gearDisplay controller="state" pages="1,2"/>
+      <gearText controller="state" pages="1,2" values="已倒下|连接中断"/>
+    </text>
+    <text id="n5_phi" name="leaderMark" xy="4,24" size="36,18" font="ui://xsbz3guorrza1o" fontSize="12" color="#ffe1bd75" align="center" vAlign="middle" autoSize="none" singleLine="true" strokeColor="#000000" strokeSize="1" text="队长" visible="false" touchable="false"/>
+  </displayList>
+</component>

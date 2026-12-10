@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="488,416" opaque="false">
+  <controller name="load" pages="0,ready,1,loading,2,empty,3,error" selected="0"/>
+  <displayList>
+    <graph id="n0_jrp" name="panelBg" xy="0,0" size="488,416" type="rect" lineSize="1" lineColor="#ff34404e" fillColor="#ff101822" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n1_jrp" name="titleText" xy="16,10" size="280,30" font="ui://xsbz3guorrza1o" fontSize="21" color="#fff1d5" vAlign="middle" autoSize="none" singleLine="true" text="入队申请" touchable="false"/>
+    <text id="n2_jrp" name="requestCountText" xy="312,12" size="160,26" font="ui://xsbz3guorrza1o" fontSize="18" color="#e1bd75" align="right" vAlign="middle" autoSize="none" singleLine="true" text="" touchable="false"/>
+    <list id="n3_jrp" name="joinRequestList" xy="8,50" size="472,306" layout="column" overflow="scroll" scroll="vertical" scrollBar="hidden" lineGap="6" defaultItem="ui://iejdjmxgtm0010" autoItemSize="true" autoClearItems="true" selectionMode="none">
+      <gearDisplay controller="load" pages="0"/>
+    </list>
+    <text id="n4_jrp" name="emptyRequestsText" xy="32,166" size="424,64" font="ui://xsbz3guorrza1o" fontSize="18" color="#b0bfce" align="center" vAlign="middle" autoSize="shrink" text="暂无入队申请" touchable="false">
+      <gearDisplay controller="load" pages="1,2,3"/>
+      <gearText controller="load" pages="1,2,3" values="正在获取入队申请…|暂无入队申请|入队申请暂时无法获取"/>
+    </text>
+    <component id="n5_jrp" name="refreshRequestsButton" src="edc1y" pkg="xsbz3guo" xy="8,364" size="136,44">
+      <Button title="刷新申请" titleFontSize="18"/>
+    </component>
+    <text id="n6_jrp" name="requestStatusText" xy="156,364" size="316,44" font="ui://xsbz3guorrza1o" fontSize="17" color="#e1bd75" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+  </displayList>
+</component>

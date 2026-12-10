@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="576,64" opaque="false">
+  <controller name="invite" pages="0,available,1,sending,2,invited,3,unavailable" selected="0"/>
+  <displayList>
+    <graph id="n0_top" name="rowBg" xy="0,0" size="576,64" type="rect" lineSize="0" fillColor="#ff202f3f" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n1_top" name="playerNameText" xy="12,6" size="400,28" font="ui://xsbz3guorrza1o" fontSize="19" color="#f3f5f8" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <text id="n2_top" name="playerStatusText" xy="12,36" size="400,22" font="ui://xsbz3guorrza1o" fontSize="15" color="#b0bfce" vAlign="middle" autoSize="shrink" singleLine="true" text="在线" touchable="false"/>
+    <component id="n3_top" name="invitePlayerButton" src="edc1y" pkg="xsbz3guo" xy="432,10" size="132,44">
+      <gearDisplay controller="invite" pages="0"/>
+      <relation target="" sidePair="right-right"/>
+      <Button title="邀请" titleFontSize="18"/>
+    </component>
+    <text id="n4_top" name="inviteStateText" xy="432,10" size="132,44" font="ui://xsbz3guorrza1o" fontSize="17" color="#e1bd75" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="已邀请" touchable="false">
+      <gearDisplay controller="invite" pages="1,2,3"/>
+      <gearText controller="invite" pages="1,2,3" values="发送中…|已邀请|不可邀请"/>
+      <relation target="" sidePair="right-right"/>
+    </text>
+  </displayList>
+</component>

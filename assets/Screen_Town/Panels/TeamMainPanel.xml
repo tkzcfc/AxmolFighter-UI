@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1024,600" opaque="true">
+  <controller name="mode" pages="0,browse,1,create,2,manage" selected="0"/>
+  <displayList>
+    <image id="n0_tm" name="panelBg" src="su8j1j" fileName="Images/img_frame_bg_2.png" pkg="xsbz3guo" xy="0,0" size="1024,600" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n1_tm" name="titleText" xy="28,16" size="760,40" font="ui://xsbz3guorrza1n" fontSize="30" color="#fff1d5" vAlign="middle" autoSize="none" singleLine="true" text="队伍" touchable="false"/>
+    <component id="n2_tm" name="closeButton" src="edc11c" pkg="xsbz3guo" xy="956,8" size="60,60"/>
+    <component id="n3_tm" name="browseTab" src="edc1y" pkg="xsbz3guo" xy="28,72" size="152,44">
+      <Button title="队伍列表"/>
+    </component>
+    <component id="n4_tm" name="createTab" src="edc1y" pkg="xsbz3guo" xy="188,72" size="152,44">
+      <Button title="创建队伍"/>
+    </component>
+    <component id="n5_tm" name="myTeamTab" src="edc1y" pkg="xsbz3guo" xy="348,72" size="152,44">
+      <Button title="我的队伍"/>
+    </component>
+    <graph id="n10_tm" name="browseTabSelected" xy="28,120" size="152,2" type="rect" lineSize="0" fillColor="#ffe1bd75" touchable="false">
+      <gearDisplay controller="mode" pages="0"/>
+    </graph>
+    <graph id="n11_tm" name="createTabSelected" xy="188,120" size="152,2" type="rect" lineSize="0" fillColor="#ffe1bd75" touchable="false">
+      <gearDisplay controller="mode" pages="1"/>
+    </graph>
+    <graph id="n12_tm" name="myTeamTabSelected" xy="348,120" size="152,2" type="rect" lineSize="0" fillColor="#ffe1bd75" touchable="false">
+      <gearDisplay controller="mode" pages="2"/>
+    </graph>
+    <component id="n6_tm" name="browseView" src="tm0005" fileName="Panels/TeamBrowseView.xml" xy="24,128" size="976,416">
+      <gearDisplay controller="mode" pages="0"/>
+    </component>
+    <component id="n7_tm" name="createView" src="tm0006" fileName="Panels/TeamCreatePanel.xml" xy="24,128" size="976,416">
+      <gearDisplay controller="mode" pages="1"/>
+    </component>
+    <component id="n8_tm" name="manageView" src="tm0007" fileName="Panels/TeamManagePanel.xml" xy="24,128" size="976,416">
+      <gearDisplay controller="mode" pages="2"/>
+    </component>
+    <text id="n9_tm" name="statusText" xy="28,558" size="968,28" font="ui://xsbz3guorrza1o" fontSize="18" color="#e1bd75" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+  </displayList>
+</component>

@@ -7,6 +7,9 @@
     <component id="brsl0" name="BattleResultPanel.xml" path="/" exported="true"/>
     <component id="brcv0" name="BattleRecoveryPanel.xml" path="/" exported="true"/>
     <component id="m8ctr" name="BattleHudPanelContainer.xml" path="/" exported="true"/>
+    <component id="ph0001" name="PartyHud.xml" path="/" exported="true"/>
+    <component id="ph0002" name="PartyHudItem.xml" path="/" exported="true"/>
+    <component id="ph0003" name="PartyHpBar.xml" path="/" exported="true"/>
     <component id="p5sts" name="PlayerStatus.xml" path="/" exported="false"/>
     <component id="u2pse" name="PauseButton.xml" path="/" exported="false"/>
     <component id="s9pad" name="SkillPad.xml" path="/" exported="true"/>
