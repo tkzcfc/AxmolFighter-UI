@@ -11,9 +11,13 @@
     <text id="n3_tmi" name="memberStatusText" xy="60,32" size="242,20" font="ui://xsbz3guorrza1o" fontSize="15" color="#b0bfce" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false">
       <relation target="" sidePair="width-width"/>
     </text>
-    <component id="n4_tmi" name="transferCaptainButton" src="edc1y" pkg="xsbz3guo" xy="324,6" size="144,44" visible="false">
+    <component id="n4_tmi" name="transferCaptainButton" src="edc1y" pkg="xsbz3guo" xy="312,6" size="88,44" visible="false">
       <relation target="" sidePair="right-right"/>
       <Button title="转让队长" titleFontSize="18"/>
+    </component>
+    <component id="n5_tmi" name="kickOfflineButton" src="edc1y" pkg="xsbz3guo" xy="408,6" size="64,44" visible="false">
+      <relation target="" sidePair="right-right"/>
+      <Button title="踢出" titleFontSize="18"/>
     </component>
   </displayList>
 </component>
