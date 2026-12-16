@@ -9,43 +9,38 @@
       <property target="n_disable" propertyId="1" value="ui://iejdjmxgjtkp3c"/>
     </component>
     <component id="n4_jtkp" name="professionButton" src="jtkp8" fileName="Widgets/ProfessionMenuButton.xml" xy="219,89"/>
-    <component id="n5_jtkp" name="partnerButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="313,89">
-      <property target="n_press" propertyId="1" value="ui://iejdjmxgjtkp1z"/>
-      <property target="n_normal" propertyId="1" value="ui://iejdjmxgjtkp1y"/>
-      <property target="n_disable" propertyId="1" value="ui://iejdjmxgjtkp1x"/>
-    </component>
-    <component id="n6_jtkp" name="skillButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="31,169">
+    <component id="n6_jtkp" name="skillButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="313,89">
       <property target="n_press" propertyId="1" value="ui://iejdjmxgjtkp2n"/>
       <property target="n_normal" propertyId="1" value="ui://iejdjmxgjtkp2m"/>
       <property target="n_disable" propertyId="1" value="ui://iejdjmxgjtkp2l"/>
     </component>
-    <component id="n19_hflt" name="petButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="125,169">
+    <component id="n19_hflt" name="petButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="31,169">
       <property target="n_press" propertyId="1" value="ui://iejdjmxgjtkp1k"/>
       <property target="n_normal" propertyId="1" value="ui://iejdjmxgjtkp1j"/>
       <property target="n_disable" propertyId="1" value="ui://iejdjmxgjtkp1i"/>
     </component>
-    <component id="n21_hflt" name="setupButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="219,169">
+    <component id="n21_hflt" name="setupButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="125,169">
       <property target="n_press" propertyId="1" value="ui://iejdjmxgjtkp2q"/>
       <property target="n_normal" propertyId="1" value="ui://iejdjmxgjtkp2p"/>
       <property target="n_disable" propertyId="1" value="ui://iejdjmxgjtkp2o"/>
     </component>
-    <component id="n20_hflt" name="bagButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="313,169">
+    <component id="n20_hflt" name="bagButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="219,169">
       <property target="n_press" propertyId="1" value="ui://iejdjmxgjtkp1e"/>
       <property target="n_normal" propertyId="1" value="ui://iejdjmxgjtkp1d"/>
       <property target="n_disable" propertyId="1" value="ui://iejdjmxgjtkp1c"/>
     </component>
-    <component id="n22_dngn" name="dungeonButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="31,249" size="92,78">
+    <component id="n22_dngn" name="dungeonButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="313,169" size="92,78">
       <property target="n_press" propertyId="1" value=""/>
       <property target="n_normal" propertyId="1" value=""/>
       <property target="n_disable" propertyId="1" value=""/>
     </component>
-    <text id="n23_dngn" name="dungeonButtonLabel" xy="31,249" size="92,78" font="ui://xsbz3guorrza1o" fontSize="22" bold="true" color="#4d5963" align="center" vAlign="middle" autoSize="none" singleLine="true" text="副本" touchable="false"/>
-    <component id="n24_team" name="teamButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="125,249" size="92,78">
+    <text id="n23_dngn" name="dungeonButtonLabel" xy="313,169" size="92,78" font="ui://xsbz3guorrza1o" fontSize="22" bold="true" color="#4d5963" align="center" vAlign="middle" autoSize="none" singleLine="true" text="副本" touchable="false"/>
+    <component id="n24_team" name="teamButton" src="jtkp7" fileName="Widgets/MenuButton.xml" xy="31,249" size="92,78">
       <property target="n_press" propertyId="1" value=""/>
       <property target="n_normal" propertyId="1" value=""/>
       <property target="n_disable" propertyId="1" value=""/>
     </component>
-    <text id="n25_team" name="teamButtonLabel" xy="125,249" size="92,78" font="ui://xsbz3guorrza1o" fontSize="22" bold="true" color="#4d5963" align="center" vAlign="middle" autoSize="none" singleLine="true" text="组队" touchable="false"/>
+    <text id="n25_team" name="teamButtonLabel" xy="31,249" size="92,78" font="ui://xsbz3guorrza1o" fontSize="22" bold="true" color="#4d5963" align="center" vAlign="middle" autoSize="none" singleLine="true" text="组队" touchable="false"/>
     <image id="n13_ilnm" name="n13" src="jtkp17" fileName="Images/Menu/ui_zjm_caidan_touxiangdi.png" xy="31,21"/>
     <loader id="n16_ilnm" name="loaderHeadIcon" xy="83,25" size="186,88" scale="0.55,0.55" url="ui://37kbt1d9ilnmj7" autoSize="true"/>
     <text id="n17_ilnm" name="nameText" xy="189,24" size="144,29" font="ui://xsbz3guomwfiaz" fontSize="20" color="#ffffff" autoClearText="true" text="我是名称几个字"/>

@@ -4,7 +4,7 @@
     <graph id="n0_dsp" name="bg" xy="0,0" size="1280,720" type="rect" lineSize="0" fillColor="#ff10151e" touchable="false">
       <relation target="" sidePair="width-width,height-height"/>
     </graph>
-    <loader id="n1_dsp" name="container" xy="0,0" size="1280,720" url="ui://dngn7c4qdspc0002" align="center" vAlign="middle" fill="scaleMatchWidth">
+    <loader id="n1_dsp" name="container" xy="0,0" size="1280,720" url="ui://dngn7c4qdspc0002" align="center" vAlign="middle" fill="scale">
       <relation target="" sidePair="width-width,height-height"/>
     </loader>
     <component id="n2_dsp" name="btnBack" src="mwfiav" fileName="Widgets/ButtonBack.xml" pkg="xsbz3guo" xy="24,22" size="130,65">

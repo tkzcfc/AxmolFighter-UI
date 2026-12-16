@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1280,720" opaque="false" overflow="visible">
   <displayList>
-    <text id="n0_btxt" name="smallTipText" xy="448,80" size="544,64" font="ui://xsbz3guorrza1o" fontSize="22" color="#ffffff" align="center" vAlign="middle" autoSize="shrink" singleLine="false" ubb="false" vars="false" text="" visible="false" alpha="0" touchable="false">
+    <text id="n0_btxt" name="smallTipText" xy="440,80" size="544,64" font="ui://xsbz3guorrza1o" fontSize="22" color="#ffffff" align="center" vAlign="middle" autoSize="shrink" singleLine="false" ubb="false" vars="false" text="" visible="false" alpha="0" touchable="false">
       <relation target="" sidePair="center-center,top-top"/>
     </text>
-    <loader id="n1_btxt" name="largeTipImage" xy="600,424" size="80,64" group="n3_btxt" url="" align="center" vAlign="middle" fill="scale" shrinkOnly="true" autoSize="false" aspect="true" errorSign="false" visible="false" alpha="0" touchable="false"/>
-    <text id="n2_btxt" name="largeTipText" xy="472,500" size="336,152" group="n3_btxt" font="ui://xsbz3guorrza1n" fontSize="32" color="#ffffff" align="center" vAlign="middle" autoSize="shrink" singleLine="false" ubb="false" vars="false" text="" alpha="0" touchable="false"/>
-    <group id="n3_btxt" name="largeTipGroup" xy="472,424" size="336,228" advanced="true" layout="none" autoSizeDisabled="true" excludeInvisibles="false" visible="false" alpha="0" touchable="false">
+    <loader id="n1_btxt" name="largeTipImage" xy="584,344" size="80,64" group="n3_btxt" url="" align="center" vAlign="middle" fill="scale" shrinkOnly="true" autoSize="false" aspect="true" errorSign="false" visible="false" alpha="0" touchable="false"/>
+    <text id="n2_btxt" name="largeTipText" xy="456,420" size="336,152" group="n3_btxt" font="ui://xsbz3guorrza1n" fontSize="32" color="#ffffff" align="center" vAlign="middle" autoSize="shrink" singleLine="false" ubb="false" vars="false" text="" alpha="0" touchable="false"/>
+    <group id="n3_btxt" name="largeTipGroup" xy="456,344" size="336,228" advanced="true" layout="none" autoSizeDisabled="true" excludeInvisibles="false" visible="false" alpha="0" touchable="false">
       <relation target="" sidePair="center-center,bottom-bottom"/>
     </group>
-    <text id="n4_btxt" name="sceneTitleText" xy="472,280" size="296,96" font="ui://xsbz3guorrza1n" fontSize="42" color="#f2d38a" align="center" vAlign="middle" autoSize="shrink" singleLine="false" ubb="false" vars="false" text="" visible="false" alpha="0" touchable="false">
+    <text id="n4_btxt" name="sceneTitleText" xy="456,236" size="296,96" font="ui://xsbz3guorrza1n" fontSize="42" color="#f2d38a" align="center" vAlign="middle" autoSize="shrink" singleLine="false" ubb="false" vars="false" text="" visible="false" alpha="0" touchable="false">
       <relation target="" sidePair="center-center,middle-middle"/>
     </text>
-    <text id="n5_btxt" name="portalDeniedText" xy="448,160" size="544,48" font="ui://xsbz3guorrza1o" fontSize="22" color="#ff8f8f" align="center" vAlign="middle" autoSize="shrink" singleLine="false" ubb="false" vars="false" text="" visible="false" alpha="0" touchable="false">
+    <text id="n5_btxt" name="portalDeniedText" xy="248,160" size="544,48" font="ui://xsbz3guorrza1o" fontSize="22" color="#ff8f8f" align="center" vAlign="middle" autoSize="shrink" singleLine="false" ubb="false" vars="false" text="" visible="false" alpha="0" touchable="false">
       <relation target="" sidePair="center-center,top-top"/>
     </text>
   </displayList>

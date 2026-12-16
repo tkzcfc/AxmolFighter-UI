@@ -7,6 +7,7 @@
     <component id="copy0004" name="CopyItem.xml" path="/" exported="true"/>
     <component id="detl0005" name="DungeonDetail.xml" path="/" exported="true"/>
     <component id="prct0006" name="PracticeButton.xml" path="/" exported="true"/>
+    <component id="ctgr0007" name="CategoryItem.xml" path="/" exported="true"/>
   </resources>
   <publish name=""/>
 </packageDescription>

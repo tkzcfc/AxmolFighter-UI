@@ -7,7 +7,10 @@
     <graph id="n1_cpy" name="selection" xy="0,0" size="368,72" type="rect" lineSize="2" lineColor="#ffe1bd75" fillColor="#ff33312c" visible="false" touchable="false">
       <relation target="" sidePair="width-width,height-height"/>
     </graph>
-    <text id="n2_cpy" name="label" xy="24,14" size="320,44" font="ui://xsbz3guorrza1o" fontSize="28" color="#f3f5f8" vAlign="middle" autoSize="none" singleLine="true" text="" touchable="false">
+    <text id="n2_cpy" name="label" xy="20,6" size="328,36" font="ui://xsbz3guorrza1o" fontSize="24" color="#f3f5f8" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false">
+      <relation target="" sidePair="width-width"/>
+    </text>
+    <text id="n3_cpy" name="statusText" xy="20,44" size="328,22" font="ui://xsbz3guorrza1o" fontSize="16" color="#aebdce" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false">
       <relation target="" sidePair="width-width"/>
     </text>
   </displayList>

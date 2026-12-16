@@ -7,7 +7,7 @@
     <graph id="n1_chp" name="selection" xy="0,0" size="248,60" type="rect" lineSize="2" lineColor="#ffe1bd75" fillColor="#ff33312c" visible="false" touchable="false">
       <relation target="" sidePair="width-width,height-height"/>
     </graph>
-    <text id="n2_chp" name="label" xy="20,12" size="208,36" font="ui://xsbz3guorrza1o" fontSize="22" color="#e7edf4" vAlign="middle" autoSize="none" singleLine="true" text="" touchable="false">
+    <text id="n2_chp" name="label" xy="16,12" size="216,36" font="ui://xsbz3guorrza1o" fontSize="21" color="#e7edf4" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false">
       <relation target="" sidePair="width-width"/>
     </text>
   </displayList>

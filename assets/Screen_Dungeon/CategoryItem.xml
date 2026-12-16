@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="164,58" overflow="hidden" extention="Button">
+  <displayList>
+    <graph id="n0_ctg" name="bg" xy="0,0" size="164,58" type="rect" lineSize="1" lineColor="#ff34404e" fillColor="#ff182230" touchable="false"/>
+    <graph id="n1_ctg" name="selection" xy="0,0" size="164,58" type="rect" lineSize="1" lineColor="#ffe1bd75" fillColor="#ff38352c" visible="false" touchable="false"/>
+    <text id="n2_ctg" name="label" xy="10,4" size="144,50" font="ui://xsbz3guorrza1n" fontSize="22" color="#eee5d3" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+  </displayList>
+  <Button sound="ui://xsbz3guorrzaa4" downEffect="scale" downEffectValue=".98"/>
+</component>

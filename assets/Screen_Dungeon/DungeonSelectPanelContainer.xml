@@ -1,15 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1280,720">
   <displayList>
-    <graph id="n0_dsc" name="headerBg" xy="0,0" size="1280,112" type="rect" lineSize="0" fillColor="#ff161e2a" touchable="false"/>
-    <graph id="n1_dsc" name="headerRule" xy="48,112" size="1184,1" type="rect" lineSize="0" fillColor="#ff34404e" touchable="false"/>
-    <graph id="n2_dsc" name="titleAccent" xy="176,88" size="40,3" type="rect" lineSize="0" fillColor="#ffe1bd75" touchable="false"/>
-    <text id="n3_dsc" name="title" xy="176,30" size="1008,48" font="ui://xsbz3guorrza1n" fontSize="36" color="#fff1d5" vAlign="middle" autoSize="none" singleLine="true" text="副本选择" touchable="false"/>
-    <graph id="n4_dsc" name="chapterBack" xy="40,140" size="264,520" type="rect" lineSize="1" lineColor="#ff2b3644" fillColor="#ff131b26" touchable="false"/>
-    <graph id="n5_dsc" name="copyBack" xy="312,140" size="384,520" type="rect" lineSize="1" lineColor="#ff2b3644" fillColor="#ff131b26" touchable="false"/>
-    <list id="n6_dsc" name="chapterList" xy="48,148" size="248,504" layout="column" overflow="scroll" scroll="vertical" scrollBar="hidden" lineGap="8" defaultItem="ui://dngn7c4qchpi0003" autoItemSize="true" autoClearItems="true"/>
-    <list id="n7_dsc" name="copyList" xy="320,148" size="368,504" layout="column" overflow="scroll" scroll="vertical" scrollBar="hidden" lineGap="10" defaultItem="ui://dngn7c4qcopy0004" autoItemSize="true" autoClearItems="true"/>
-    <component id="n8_dsc" name="detail" src="detl0005" fileName="DungeonDetail.xml" xy="720,140" size="512,520"/>
-    <text id="n9_dsc" name="emptyText" xy="72,324" size="1136,72" font="ui://xsbz3guorrza1o" fontSize="26" color="#c9d3df" align="center" vAlign="middle" autoSize="shrink" singleLine="false" text="" visible="false" touchable="false"/>
+    <graph id="n0_dsc" name="headerBg" xy="0,0" size="1280,100" type="rect" lineSize="0" fillColor="#ff161e2a" touchable="false"/>
+    <graph id="n1_dsc" name="headerRule" xy="32,100" size="1216,1" type="rect" lineSize="0" fillColor="#ff34404e" touchable="false"/>
+    <graph id="n2_dsc" name="titleAccent" xy="180,82" size="36,3" type="rect" lineSize="0" fillColor="#ffe1bd75" touchable="false"/>
+    <text id="n3_dsc" name="title" xy="180,20" size="280,52" font="ui://xsbz3guorrza1n" fontSize="38" color="#fff1d5" vAlign="middle" autoSize="none" singleLine="true" text="副本" touchable="false"/>
+    <text id="n10_dsc" name="partyRosterText" xy="560,18" size="680,66" font="ui://xsbz3guorrza1o" fontSize="18" color="#c9d3df" align="right" vAlign="middle" autoSize="shrink" singleLine="false" text="" touchable="false"/>
+    <list id="n11_dsc" name="categoryList" xy="32,112" size="1216,58" layout="row" overflow="scroll" scroll="horizontal" scrollBar="hidden" colGap="8" defaultItem="ui://dngn7c4qctgr0007" autoItemSize="true" autoClearItems="true" selectionMode="none"/>
+    <text id="n12_dsc" name="categoryDescription" xy="36,178" size="1024,30" font="ui://xsbz3guorrza1o" fontSize="18" color="#97aabe" vAlign="middle" autoSize="shrink" singleLine="true" text="" touchable="false"/>
+    <graph id="n4_dsc" name="chapterBack" xy="32,220" size="248,438" type="rect" lineSize="1" lineColor="#ff2b3644" fillColor="#ff131b26" touchable="false"/>
+    <graph id="n5_dsc" name="copyBack" xy="296,220" size="422,438" type="rect" lineSize="1" lineColor="#ff2b3644" fillColor="#ff131b26" touchable="false"/>
+    <text id="n13_dsc" name="chapterHeading" xy="48,230" size="216,28" font="ui://xsbz3guorrza1o" fontSize="18" color="#97aabe" vAlign="middle" autoSize="shrink" singleLine="true" text="章节" touchable="false"/>
+    <text id="n14_dsc" name="copyHeading" xy="312,230" size="390,28" font="ui://xsbz3guorrza1o" fontSize="18" color="#97aabe" vAlign="middle" autoSize="shrink" singleLine="true" text="选择关卡" touchable="false"/>
+    <list id="n6_dsc" name="chapterList" xy="40,268" size="232,382" layout="column" overflow="scroll" scroll="vertical" scrollBar="hidden" lineGap="8" defaultItem="ui://dngn7c4qchpi0003" autoItemSize="true" autoClearItems="true" selectionMode="none"/>
+    <list id="n7_dsc" name="copyList" xy="304,268" size="406,382" layout="column" overflow="scroll" scroll="vertical" scrollBar="hidden" lineGap="8" defaultItem="ui://dngn7c4qcopy0004" autoItemSize="true" autoClearItems="true" selectionMode="none"/>
+    <component id="n8_dsc" name="detail" src="detl0005" fileName="DungeonDetail.xml" xy="736,220" size="512,438"/>
+    <text id="n9_dsc" name="emptyText" xy="64,330" size="622,140" font="ui://xsbz3guorrza1o" fontSize="24" color="#c9d3df" align="center" vAlign="middle" autoSize="shrink" singleLine="false" text="" visible="false" touchable="false"/>
+    <text id="n15_dsc" name="selectionHint" xy="36,670" size="1208,28" font="ui://xsbz3guorrza1o" fontSize="17" color="#97aabe" vAlign="middle" autoSize="shrink" singleLine="true" text="选择关卡查看详情，确认后开始挑战。" touchable="false"/>
   </displayList>
 </component>
